@@ -1,0 +1,9 @@
+node_modules
+dist
+dev-dist
+*.local
+.DS_Store
+.vite
+
+# Claude Code 로컬 설정
+.claude/

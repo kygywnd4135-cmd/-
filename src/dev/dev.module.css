@@ -1,0 +1,185 @@
+/* 왼쪽 위 모서리 — 길게 누르면 개발 도구가 열린다 */
+.hotspot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 5000;
+  width: calc(env(safe-area-inset-left) + 36px);
+  height: calc(env(safe-area-inset-top) + 36px);
+  touch-action: none;
+}
+
+/* 맥(마우스)에서만 보이는 개발 도구 버튼 */
+.devButton {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 5000;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.7);
+  font: 700 11px/1 ui-monospace, Menlo, monospace;
+  letter-spacing: 0.08em;
+}
+
+.devButton:hover {
+  background: rgba(255, 255, 255, 0.22);
+  color: #fff;
+}
+
+/* ── 터치 표시 ── */
+.touchLayer {
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  pointer-events: none;
+}
+
+.touchDot {
+  position: absolute;
+  width: 56px;
+  height: 56px;
+  margin: -28px 0 0 -28px;
+  border: 3px solid rgba(255, 255, 255, 0.95);
+  border-radius: 50%;
+  background: rgba(66, 255, 120, 0.35);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+
+/* ── 패널 ── */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 8000;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(360px, 86vw);
+  padding: calc(env(safe-area-inset-top) + 16px) calc(env(safe-area-inset-right) + 16px)
+    calc(env(safe-area-inset-bottom) + 16px) 16px;
+  background: #111;
+  color: #f2f2f2;
+  font-size: 15px;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 18px;
+}
+
+.close {
+  padding: 6px 10px;
+  color: #aaa;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  flex: 1;
+  height: 44px;
+  border-radius: 10px;
+  background: #262626;
+  font-weight: 600;
+}
+
+.list {
+  flex: 1;
+  min-height: 0;
+  margin: 0 -4px;
+  padding: 0 4px;
+}
+
+.sectionTitle {
+  margin: 14px 0 6px;
+  color: var(--c-neon-green);
+  font-family: var(--font-slab);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.sceneItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.sceneItem code {
+  color: #777;
+  font-size: 12px;
+}
+
+.sceneItemActive {
+  background: #2c2c2c;
+  box-shadow: inset 3px 0 0 var(--c-neon-green);
+}
+
+.toggles {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-top: 8px;
+  border-top: 1px solid #2a2a2a;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 44px;
+  padding: 0 4px;
+}
+
+.switch {
+  position: relative;
+  width: 46px;
+  height: 28px;
+  border-radius: 999px;
+  background: #3a3a3a;
+  transition: background-color 0.2s;
+}
+
+.switch::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.2s var(--ease-out);
+}
+
+.switch[data-on] {
+  background: var(--c-green-deep);
+}
+
+.switch[data-on]::after {
+  transform: translateX(18px);
+}
+
+.hint {
+  color: #777;
+  font-size: 12px;
+  line-height: 1.6;
+}

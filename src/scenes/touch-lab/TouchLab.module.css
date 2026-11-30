@@ -1,0 +1,115 @@
+.fill {
+  position: absolute;
+  inset: 0;
+}
+
+/* ── 작은 화면 ── */
+.smallHint {
+  position: absolute;
+  top: 22px;
+  left: 0;
+  right: 0;
+  color: var(--c-ink-sub);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.rail {
+  position: absolute;
+  top: 56px;
+  left: 0;
+  right: 0;
+  height: 176px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 0 28px;
+}
+
+.railItem {
+  flex: none;
+}
+
+/* ── 큰 화면 ── */
+.board {
+  position: absolute;
+  inset: 0;
+  transition: background-color 0.15s;
+}
+
+.canDrop {
+  background-color: rgba(66, 255, 120, 0.08);
+}
+
+.over {
+  background-color: rgba(66, 255, 120, 0.2);
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.log {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.78);
+  color: var(--c-white);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  pointer-events: none;
+}
+
+.tools {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.tool {
+  flex: none;
+  width: 120px;
+  height: 72px;
+  border-radius: 16px;
+  background: var(--c-ink);
+  color: var(--c-white);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.swipePad {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed #bdbdbd;
+  border-radius: 16px;
+  background: var(--c-white);
+  color: var(--c-ink-sub);
+  font-size: 15px;
+  font-weight: 600;
+  touch-action: none;
+  cursor: grab;
+}
+
+.mouseHint {
+  position: absolute;
+  top: 66px;
+  left: 20px;
+  right: 20px;
+  color: var(--c-ink-sub);
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  pointer-events: none;
+}

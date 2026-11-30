@@ -1,0 +1,153 @@
+/* 사전질문 — 값은 Figma 1500:11890 (본체) / 1500:6993 (모듈) 그대로 */
+
+.screen {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+/* ── 작은 화면: 1 · 2 · 3 ─────────────── */
+
+/* 지름 106, y 72 */
+.step {
+  position: absolute;
+  top: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 106px;
+  height: 106px;
+  border-radius: 50%;
+  font-family: var(--font-display);
+  font-size: 36px;
+  letter-spacing: -0.72px;
+  line-height: 45px;
+}
+
+/* ── 큰 화면 ───────────────────────────── */
+
+/* 카드 468×604, 중심 (323, 386), 모서리 46 */
+.card {
+  position: absolute;
+  top: 84px;
+  left: 89px;
+  width: 468px;
+  height: 604px;
+  border-radius: 46px;
+}
+
+.cardBody {
+  position: absolute;
+  inset: 0;
+}
+
+/* 질문 — 가운데 y 186 (두 줄이면 150 부터, 한 줄이면 168 부터) */
+.question {
+  position: absolute;
+  top: calc(186px - 84px);
+  /* Figma 질문은 카드(323)가 아니라 화면 가운데(320)에 맞춰져 있다 */
+  left: -3px;
+  width: 100%;
+  margin: 0;
+  transform: translateY(-50%);
+  color: #131313;
+  font-family: var(--font-ko);
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  white-space: pre-line;
+}
+
+/* 답 392×73 (카드 안 34, 184 / 268 / 352), 글 24 */
+.answer {
+  position: absolute;
+  left: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 392px;
+  height: 73px;
+  border-radius: 200px;
+  color: #000;
+  font-family: var(--font-ko);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: opacity 0.2s, box-shadow 0.2s;
+}
+
+.answer[data-chosen] {
+  box-shadow: 0 0 0 3px #131313;
+}
+
+.answer[data-dim] {
+  opacity: 0.35;
+}
+
+/* 마이크 392×68.55 (카드 안 34, 436) */
+.micSlot {
+  position: absolute;
+  top: calc(520px - 84px);
+  left: 34px;
+}
+
+.mic {
+  position: relative;
+  display: block;
+  width: 392px;
+  height: 68.55px;
+  border-radius: 200px;
+  background: #8a8a8a;
+  transition: background-color 0.2s;
+}
+
+.mic[data-recording] {
+  background: #000;
+}
+
+/* 마이크 아이콘 (182, 15.5) */
+.micIcon {
+  position: absolute;
+  top: 15.5px;
+  left: 182px;
+  display: block;
+}
+
+.wave {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+/* 건너뛰기 (294, 632) — 가운데 */
+.skip {
+  position: absolute;
+  top: calc(632px - 84px);
+  left: 50%;
+  translate: -50% 0;
+  padding: 0 12px;
+  color: #000;
+  font-family: var(--font-ko);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* < 뒤로 (20, 31) */
+.back {
+  position: absolute;
+  top: 21px;
+  left: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 31.38px;
+  height: 37.19px;
+}
+
+.back img {
+  display: block;
+  width: 11.38px;
+  height: 17.19px;
+}

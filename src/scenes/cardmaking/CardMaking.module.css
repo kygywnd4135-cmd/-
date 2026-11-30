@@ -1,0 +1,279 @@
+/* 카드 만들기 — 값은 Figma 1500:16454 (본체) / 1500:8561 (모듈) 그대로 */
+
+.screen {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #f8f6f7;
+}
+
+/* ── 작은 화면: 구조도 ─────────────────── */
+
+.diagramWrap {
+  position: absolute;
+  inset: 0;
+}
+
+.diagram {
+  position: absolute;
+  inset: 0;
+  display: block;
+  overflow: visible;
+}
+
+/* 흰 꼬리표 — 가운데 기준 (left 가 가운데 x) */
+.pill {
+  position: absolute;
+  translate: -50% 0;
+  padding: 5.384px 16.153px;
+  border-radius: 270px;
+  background: #fff;
+  color: #000;
+  font-family: var(--font-ko);
+  font-size: 16.153px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* ── 큰 화면 ───────────────────────────── */
+
+/* "카드를 만드는 중이에요..." (147, 125) 34.58px — 가운데 319 */
+.title {
+  position: absolute;
+  z-index: 3;
+  top: 125px;
+  left: 319px;
+  translate: -50% 0;
+  margin: 0;
+  color: #131313;
+  font-family: var(--font-ko);
+  font-size: 34.582px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* 카드 277×373 (181, 217), 모서리 15, 그림자 0 4 18 25% */
+.card {
+  position: absolute;
+  top: 217px;
+  left: 181px;
+  width: 277px;
+  height: 373px;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+.dots {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+/* 퍼센트 (282, 369) 75.9×50.9 — 가운데 (320, 394.4) */
+.percent {
+  position: absolute;
+  top: 369px;
+  left: 319.95px;
+  translate: -50% 0;
+  padding: 9.728px;
+  border: 1.216px solid #e0e0e0;
+  border-radius: 243px;
+  background: #fff;
+  box-shadow: 0 4.864px 6.08px rgba(0, 0, 0, 0.1);
+  color: #00925a;
+  font-family: var(--font-ko);
+  font-size: 24.321px;
+  font-weight: 600;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* < 뒤로 (20, 31) */
+.back {
+  position: absolute;
+  z-index: 3;
+  top: 21px;
+  left: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 31.38px;
+  height: 37.19px;
+}
+
+.back img {
+  display: block;
+  width: 11.38px;
+  height: 17.19px;
+}
+
+/* ── 카드 뒷면 (Figma 1500:12913) ─────── */
+
+/* 뒤집을 때 입체감 */
+.flipStage {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  perspective: 1200px;
+}
+
+/* 카드 277×373 (181, 217) — 만드는 중 카드와 같은 자리 */
+.backCard {
+  position: absolute;
+  top: 217px;
+  left: 181px;
+  width: 277px;
+  height: 373px;
+  border-radius: 15px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}
+
+/* 검은 동그라미 62 */
+.spot {
+  position: absolute;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: #000;
+  pointer-events: none;
+}
+
+/* click! 배지 자리: 그림자 원 (378, 315) 131 / 검은 원 (355, 302) 128 + 흰 테두리 8 (밖) */
+.badgeWrap {
+  position: absolute;
+  z-index: 3;
+  top: 294px;
+  left: 347px;
+  width: 162px;
+  height: 152px;
+}
+
+.badge {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.badgeInner {
+  position: absolute;
+  inset: 0;
+  display: block;
+  transform-origin: 72px 72px;
+}
+
+.badgeShadow {
+  position: absolute;
+  top: calc(315px - 294px);
+  left: calc(378px - 347px);
+  width: 131px;
+  height: 131px;
+  border-radius: 50%;
+  background: #393838;
+}
+
+.badgeFace {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 128px;
+  height: 128px;
+  box-sizing: content-box;
+  border: 8px solid #fff;
+  border-radius: 50%;
+  background: #000;
+}
+
+/* "click!" Jaro 54.23, 112×68, 12.06° — 가운데 (419.85, 363.95) */
+.badgeText {
+  position: absolute;
+  top: calc(363.95px - 294px - 34px);
+  left: calc(419.85px - 347px - 56px);
+  width: 112px;
+  height: 68px;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 54.231px;
+  line-height: 68px;
+  text-align: center;
+  transform: rotate(12.06deg);
+}
+
+/* ── 카드 앞면 (Figma 1500:15748 이야기 소개) ── */
+
+/* 검은 배경 — 뒤집을 때 차오름 */
+.night {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  pointer-events: none;
+}
+
+/* 앞면 카드 437×591.95 (100, 66.9) */
+.frontCard {
+  position: absolute;
+  top: 66.9px;
+  left: 100px;
+  width: 437px;
+  height: 591.95px;
+  backface-visibility: hidden;
+}
+
+.backCard {
+  backface-visibility: hidden;
+}
+
+/* "Scroll" (300, 694) 흰 16px + 아래 점 화살표 (310, 722) */
+.scrollHint {
+  position: absolute;
+  z-index: 3;
+  top: 694px;
+  left: 320px;
+  translate: -50% 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+  font-family: var(--font-ko);
+  font-size: 16px;
+  line-height: 19px;
+  pointer-events: none;
+}
+
+.scrollHint img {
+  display: block;
+  width: 11.38px;
+  height: 17.19px;
+  margin-top: 6px;
+  /* 흰색 점 화살표 (회전·위치는 motion style) */
+  filter: invert(1);
+}
+
+.scrollButton {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 12px 6px;
+  color: inherit;
+  font: inherit;
+  pointer-events: auto;
+}
+
+/* 카드 앞면이 나오면 스크롤되는 영역 — 위 750 은 카드, 그 아래 이야기 4컷 */
+.revealScroller {
+  position: absolute;
+  inset: 0;
+  overflow-x: hidden;
+}
+
+.intro {
+  position: relative;
+  width: 639px;
+  height: 750px;
+  overflow: hidden;
+}

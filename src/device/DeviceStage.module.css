@@ -1,0 +1,5 @@
+.stage {
+  position: absolute;
+  transform-origin: 0 0;
+  touch-action: none;
+}

@@ -1,0 +1,32 @@
+/*
+ * 디자인 토큰 — Figma "제디스4 / 최종 UI 클로드 연결" 에서 추출
+ * 화면 코드에서는 hex 값을 직접 쓰지 말고 이 변수를 쓴다.
+ */
+:root {
+  /* 바탕 */
+  --c-device: #000000; /* 기기 본체 / 화면 바깥 */
+  --c-bg: #f8f6f7; /* 화면 기본 배경 */
+  --c-grid: #eaeaea; /* 배경 격자선 */
+  --c-line: #dadada; /* 버튼 테두리 */
+
+  /* 글자 */
+  --c-ink: #000000;
+  --c-ink-sub: #6b6b6b;
+  --c-white: #ffffff;
+
+  /* 키워드 카테고리 / 포인트 색 */
+  --c-neon-green: #42ff78;
+  --c-green-deep: #3ab127;
+  --c-orange: #ffaa79;
+  --c-lavender: #e4bffd;
+  --c-sky: #a9c4ff;
+
+  /* 서체 */
+  --font-ko: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo',
+    sans-serif;
+  --font-display: 'Jaro', var(--font-ko); /* "Sticker" 같은 큰 제목 */
+  --font-slab: 'Holtwood One SC', var(--font-ko); /* "Today's Episode", 숫자 */
+
+  /* 모션 */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+}

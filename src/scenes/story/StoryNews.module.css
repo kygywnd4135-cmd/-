@@ -1,0 +1,79 @@
+/* 이야기 뉴스 — 값은 Figma 1500:16095 그대로 */
+
+.section {
+  position: relative;
+  width: 639px;
+  height: 1558px;
+  overflow: hidden;
+  background: #f8f6f7;
+}
+
+/* 폴라로이드 — 흰 바탕, 모서리 15.51, 그림자 0 4 10 10% */
+.card {
+  position: absolute;
+  margin: 0;
+  border-radius: 15.511px;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.image {
+  position: absolute;
+  overflow: hidden;
+  border-radius: 15.511px;
+}
+
+.image img {
+  position: absolute;
+  display: block;
+  max-width: none;
+}
+
+/* 번호 28.05 검정 동그라미, Jaro 15.43 흰 글씨 */
+.badge {
+  position: absolute;
+  left: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28.05px;
+  height: 28.05px;
+  border-radius: 50%;
+  background: #000;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 15.427px;
+  letter-spacing: -0.31px;
+  line-height: 1;
+}
+
+.caption {
+  position: absolute;
+  left: 10px;
+  margin: 0;
+  color: #252525;
+  font-family: var(--font-ko);
+  font-size: 12.409px;
+  font-weight: 600;
+  line-height: 1.2;
+  /* Figma 처럼: 정해 둔 줄바꿈 + 글자 단위로 넘김 ("들 / 어올까") */
+  white-space: pre-line;
+  word-break: break-all;
+}
+
+/* 스티커 만들러 가기 (248, 1457) 143×43 */
+.cta {
+  position: absolute;
+  top: 1457px;
+  left: 319.5px;
+  translate: -50% 0;
+  padding: 12px;
+  border-radius: 200px;
+  background: #000;
+  color: #fff;
+  font-family: var(--font-ko);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 19px;
+  white-space: nowrap;
+}

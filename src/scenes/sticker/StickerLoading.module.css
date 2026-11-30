@@ -1,0 +1,79 @@
+/* 스티커 만드는 중 — 값은 Figma 1500:14646 그대로 */
+
+.screen {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #f8f6f7;
+}
+
+/* "스티커를 만들고 있어요..." (170, 119) 30px — 가운데 319.5 */
+.title {
+  position: absolute;
+  top: 119px;
+  left: 319.5px;
+  translate: -50% 0;
+  margin: 0;
+  color: #131313;
+  font-family: var(--font-ko);
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 40px;
+  white-space: nowrap;
+}
+
+/* 카드 368.5×362.4 (135, 203), 모서리 38.91 */
+.card {
+  position: absolute;
+  top: 203px;
+  left: 135px;
+  width: 368.5px;
+  height: 362.4px;
+  border-radius: 38.914px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.dots {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+/* 퍼센트 (282.1, 358.7) 74.9×50.9 — 가운데 (319.55, 384.15) */
+.percent {
+  position: absolute;
+  top: 358.7px;
+  left: 319.55px;
+  translate: -50% 0;
+  padding: 9.728px;
+  border: 1.216px solid #e0e0e0;
+  border-radius: 243px;
+  background: #fff;
+  box-shadow: 0 4.864px 6.08px rgba(0, 0, 0, 0.1);
+  color: #00925a;
+  font-family: var(--font-ko);
+  font-size: 24.321px;
+  font-weight: 600;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* < 뒤로 (20, 31) */
+.back {
+  position: absolute;
+  top: 21px;
+  left: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 31.38px;
+  height: 37.19px;
+}
+
+.back img {
+  display: block;
+  width: 11.38px;
+  height: 17.19px;
+}

@@ -1,0 +1,37 @@
+.pad {
+  position: absolute;
+  inset: 0;
+  touch-action: none;
+  cursor: crosshair;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.ink {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+  fill: none;
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: opacity 0.2s;
+}
+
+/* 인식하는 동안 잉크를 흐리게 */
+.pad[data-status='recognizing'] .ink {
+  opacity: 0.45;
+}
+
+.status {
+  position: absolute;
+  right: 18px;
+  bottom: 8px;
+  color: rgba(0, 0, 0, 0.55);
+  font-size: 11px;
+  font-weight: 600;
+  pointer-events: none;
+}

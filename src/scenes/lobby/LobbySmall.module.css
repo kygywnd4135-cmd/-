@@ -1,0 +1,219 @@
+/* 메인 로비 작은 화면 — 값은 Figma 1500:5961 / 1500:17547 / 1500:18020 그대로 */
+
+.fill {
+  position: absolute;
+  inset: 0;
+}
+
+.title {
+  position: absolute;
+  top: 30px;
+  left: 39px;
+  color: var(--c-ink);
+  font-family: var(--font-display);
+  font-size: 40px;
+  font-weight: 400;
+  letter-spacing: -0.8px;
+  line-height: normal;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.toggle {
+  top: 35px;
+  left: 482px;
+}
+
+/* 아래쪽 점 화살표 (17.2 × 11.4, 원본 벡터는 세로라 -90° 돌림) */
+.chevron {
+  position: absolute;
+  top: 224px;
+  left: 314px;
+  width: 11.38px;
+  height: 17.19px;
+  transform: rotate(-90deg);
+  pointer-events: none;
+}
+
+/* Card·Balloon 아래쪽 흐려지는 띠 (y 190, 높이 62) */
+.fade {
+  position: absolute;
+  top: 190px;
+  left: 0;
+  width: 639px;
+  height: 62px;
+  background: linear-gradient(to bottom, rgba(248, 246, 247, 0) 0%, #f8f6f7 71.6%);
+  pointer-events: none;
+}
+
+/* ── 가로 목록 공통 ── */
+.shelf {
+  position: absolute;
+  inset: 0;
+}
+
+/* ── Sticker ── */
+.stickerRow {
+  display: flex;
+  gap: 12px;
+  width: max-content;
+  height: 100%;
+  padding: 74px 40px 0 0;
+}
+
+/* 칸 밖으로 잘리지 않게 (고르면 스티커가 커지므로) — 스티커는 원래 칸 안에 들어가 있다 */
+.stickerItem {
+  position: relative;
+  flex: none;
+  height: 165px;
+  border-radius: 5px;
+  filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.1));
+  cursor: pointer;
+}
+
+/* 스티커 상자 — 이 상자의 중심을 기준으로 작아지고 커진다 */
+.stickerBox {
+  position: absolute;
+  transform-origin: 50% 50%;
+}
+
+.stickerLabel {
+  position: absolute;
+  top: 117px;
+  left: 0;
+  right: 0;
+  color: var(--c-ink-sub);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: normal;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* ── Card ── */
+.cardRow {
+  position: relative;
+  height: 100%;
+}
+
+/* 카드 한 장을 위아래로 움직이는 틀 (카드는 이 안의 0,0) */
+.cardMotion {
+  position: absolute;
+}
+
+/* 카드를 누르는 영역 (고르면 이 안에서 위·아래로 움직인다) */
+.cardHit {
+  position: relative;
+  width: 107.15px;
+  height: 145.15px;
+  cursor: pointer;
+}
+
+/* ── Balloon ── */
+.balloon {
+  position: absolute;
+  top: 104px;
+  left: 35px;
+  width: 334px;
+  height: 98px;
+  border-radius: 49px 49px 49px 0;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  transition:
+    background-color 0.25s var(--ease-out),
+    box-shadow 0.2s var(--ease-out);
+}
+
+/* 고른 풍선 — 떠오른 느낌의 그림자 */
+.balloon[data-selected] {
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* Figma 텍스트 상자 (165, 140) 74×24 → 풍선 기준 (130, 36) */
+.balloonText {
+  position: absolute;
+  top: 36px;
+  left: 130px;
+  width: 74px;
+  height: 24px;
+  color: #000;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: center;
+  white-space: nowrap;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+/* 풍선 전체가 글씨 칸 — 어디에 손글씨를 써도 인식되도록 */
+.balloonInput {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0 40px;
+  border: 0;
+  border-radius: inherit;
+  outline: none;
+  resize: none;
+  overflow: hidden;
+  background: transparent;
+  color: #000;
+  caret-color: #000;
+  font-family: var(--font-ko);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: center;
+  mix-blend-mode: overlay;
+  /* 손글씨 입력·키보드·커서가 동작하도록 앱 전체의 터치/선택 막기를 여기서 푼다 */
+  touch-action: manipulation;
+  -webkit-user-select: text;
+  user-select: text;
+  -webkit-touch-callout: default;
+}
+
+/* 손글씨 칸 — 풍선 모양 그대로 (둥근 모서리 밖은 안 받음) */
+.balloonPad {
+  border-radius: inherit;
+}
+
+/* 흰색·노랑처럼 밝은 풍선에서는 overlay 글씨가 안 보여서 그냥 진하게 */
+.balloonText[data-light],
+.balloonInput[data-light] {
+  mix-blend-mode: normal;
+  color: rgba(0, 0, 0, 0.78);
+}
+
+.balloonText[data-light] {
+  color: rgba(0, 0, 0, 0.35);
+}
+
+.swatch {
+  position: absolute;
+  width: 31px;
+  height: 31px;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.swatch[data-selected] {
+  box-shadow:
+    0 0 10px rgba(0, 0, 0, 0.1),
+    inset 0 0 0 1px #fff;
+}
+
+/* 체크 (Figma Vector 472: 원 안 (11, 12), 11×8 + 선 두께) */
+.check {
+  position: absolute;
+  top: 11px;
+  left: 10px;
+  width: 13px;
+  height: 9.55px;
+  pointer-events: none;
+}
+
+.check[data-dark] {
+  filter: invert(1);
+}

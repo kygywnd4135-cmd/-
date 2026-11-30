@@ -1,0 +1,66 @@
+.slot {
+  position: absolute;
+}
+
+/* 내보낸 SVG 는 그림자 여백만큼 카드보다 크다 → 카드 흰 바탕이 자리에 맞도록 밀어서 배치 */
+.art {
+  position: absolute;
+  display: block;
+  max-width: none;
+  pointer-events: none;
+}
+
+/* ── 임시 카드 (Figma "Group 2147228811" 구조) ── */
+.placeholder {
+  overflow: hidden;
+  border-radius: 9.1px;
+  background: var(--c-white);
+  box-shadow: 0 0.91px 4.1px rgba(0, 0, 0, 0.3);
+}
+
+.inner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 107.15px;
+  height: 145.15px;
+  transform-origin: 0 0;
+}
+
+.picture {
+  position: absolute;
+  top: 3.9px;
+  left: 3.9px;
+  width: 99.3px;
+  height: 94.4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #393838;
+}
+
+.pictureLabel {
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 7px;
+  font-weight: 600;
+}
+
+.title {
+  position: absolute;
+  top: 104.3px;
+  left: 4.1px;
+  color: #131313;
+  font-size: 7.28px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: pre-line;
+}
+
+.tag {
+  position: absolute;
+  top: 103px;
+  right: 5.4px;
+  font-size: 7.85px;
+  font-weight: 800;
+  line-height: 1.2;
+}

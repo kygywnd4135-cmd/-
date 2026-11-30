@@ -1,0 +1,18 @@
+/* Figma 메인버튼: 231×63, 검정, 1px #dadada 테두리, 흰색 glow 15.5, Pretendard Bold 20 */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 231px;
+  height: 63px;
+  padding: 0 40px;
+  border: 1px solid var(--c-line);
+  border-radius: 100px;
+  background: var(--c-ink);
+  color: var(--c-white);
+  font-family: var(--font-ko);
+  font-size: 20px;
+  font-weight: 700;
+  white-space: nowrap;
+  filter: drop-shadow(0 0 15.5px var(--c-white));
+}

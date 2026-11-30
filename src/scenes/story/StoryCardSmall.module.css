@@ -1,0 +1,89 @@
+/* 작은 화면 가로 카드 — 값은 Figma 1500:8223 그대로 */
+
+.card {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #393838;
+}
+
+/* 초록 조명 (47, 0) 256×252 */
+.spot {
+  position: absolute;
+  top: 0;
+  left: 47px;
+  display: block;
+}
+
+/* 토끼 (0, -26) 227×278 */
+.rabbit {
+  position: absolute;
+  top: -26px;
+  left: 0;
+  width: 227px;
+  height: 278px;
+  max-width: none;
+}
+
+/* I CAN DO IT! (174.67, 57.97) */
+.shout {
+  position: absolute;
+  top: 57.97px;
+  left: 174.67px;
+  width: 106px;
+  height: 37px;
+  max-width: none;
+}
+
+/* Rabbit (355.96, 43.74) */
+.word {
+  position: absolute;
+  top: 43.74px;
+  left: 355.96px;
+  width: 65px;
+  height: 25px;
+}
+
+/* 제목 (354, 78.3) Bold 24.39 / 120%, 그림자 0 0 26 25% */
+.title {
+  position: absolute;
+  top: 78.3px;
+  left: 354px;
+  margin: 0;
+  color: #fff;
+  font-family: var(--font-ko);
+  font-size: 24.386px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: pre;
+  text-shadow: 0 0 26px rgba(0, 0, 0, 0.25);
+}
+
+/* 설명 (355, 145) 너비 261, SemiBold 12.95 / 150% */
+.desc {
+  position: absolute;
+  top: 145px;
+  left: 355px;
+  width: 261px;
+  margin: 0;
+  color: #919191;
+  font-family: var(--font-ko);
+  font-size: 12.955px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: pre-line;
+  word-break: break-all;
+}
+
+/* 날짜 (548, 41) */
+.date {
+  position: absolute;
+  top: 41px;
+  left: 548px;
+  color: #fff;
+  font-family: var(--font-ko);
+  font-size: 12.955px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+}

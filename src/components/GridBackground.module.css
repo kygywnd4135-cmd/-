@@ -1,0 +1,16 @@
+.grid {
+  position: absolute;
+  inset: 0;
+  display: block;
+  pointer-events: none;
+}
+
+.grid[data-tone='light'] {
+  background: var(--c-bg);
+  color: var(--c-grid);
+}
+
+.grid[data-tone='dark'] {
+  background: var(--c-device);
+  color: #2a2a2a;
+}

@@ -1,0 +1,159 @@
+/* 주인공에게 말 걸기 — 값은 Figma 1500:13948 (본체) / 1500:8890 (모듈) 그대로 */
+
+.screen {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #f8f6f7;
+}
+
+/* ── 작은 화면 ── */
+
+.thumb {
+  position: absolute;
+  width: 131.88px;
+  height: 154.53px;
+  max-width: none;
+  border-radius: 19.639px;
+  object-fit: cover;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* ── 큰 화면 ── */
+
+/* 1줄: 초록 칸 (78, 123) 429×52 + "에게" (516, 131) */
+.line1 {
+  position: absolute;
+  top: 123px;
+  left: 78px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+/* 2줄: 회색 칸 (146, 181) 141×48 + "를 해주고 싶나요?" — 간격 4 */
+.line2 {
+  position: absolute;
+  top: 181px;
+  left: 146px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.nameMark,
+.storyMark,
+.plain {
+  color: #000;
+  font-family: var(--font-ko);
+  font-size: 29.69px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.nameMark {
+  padding: 8px;
+  background: #42ff78;
+}
+
+.storyMark {
+  padding: 7px 1px 5px 4px;
+  background: #d9d9d9;
+}
+
+/* "해주신 이야기에 따라…" (167, 237) Bold 16 #848484 — 가운데 323.5 */
+.sub {
+  position: absolute;
+  top: 237px;
+  left: 323.5px;
+  translate: -50% 0;
+  margin: 0;
+  color: #848484;
+  font-family: var(--font-ko);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* 받아 적은 말 (135, 390) SemiBold 20 / 40 #00925a — 가운데 320.5 */
+.said,
+.hint {
+  position: absolute;
+  top: 390px;
+  left: 320.5px;
+  translate: -50% 0;
+  width: 560px;
+  margin: 0;
+  font-family: var(--font-ko);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 40px;
+  text-align: center;
+  word-break: keep-all;
+}
+
+.said {
+  color: #00925a;
+}
+
+.hint {
+  color: #b5b5b5;
+}
+
+.wave {
+  position: absolute;
+  inset: 0;
+  display: block;
+  pointer-events: none;
+}
+
+/* 연한 원 179 (230, 457) #42ff78 22% */
+.halo {
+  position: absolute;
+  top: 457px;
+  left: 230px;
+  width: 179px;
+  height: 179px;
+  border-radius: 50%;
+  background: rgba(66, 255, 120, 0.22);
+  pointer-events: none;
+}
+
+/* 초록 원 109 (265, 492) — 마이크 (296, 511) */
+.mic {
+  position: absolute;
+  top: 492px;
+  left: 265px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 109px;
+  height: 109px;
+  padding-top: 1px;
+  border-radius: 50%;
+  background: #42ff78;
+}
+
+.mic svg {
+  display: block;
+}
+
+/* < 뒤로 (20, 31) */
+.back {
+  position: absolute;
+  top: 21px;
+  left: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 31.38px;
+  height: 37.19px;
+}
+
+.back img {
+  display: block;
+  width: 11.38px;
+  height: 17.19px;
+}

@@ -1,0 +1,111 @@
+/*
+ * 아이패드(Safari / 홈 화면 앱)용 기본 스타일
+ * - 확대/더블탭 줌/텍스트 선택/길게 눌러 나오는 메뉴를 모두 끈다
+ * - 스크롤은 .scroll-x / .scroll-y 를 붙인 요소에서만 허용한다
+ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: var(--c-device);
+  color: var(--c-ink);
+  font-family: var(--font-ko);
+  -webkit-font-smoothing: antialiased;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+img,
+svg {
+  -webkit-user-drag: none;
+}
+
+/* 글 입력 칸은 선택·커서·손글씨 입력(Scribble)이 되어야 한다 (iOS 에서 부모의 user-select:none 이 입력을 막는 문제) */
+input,
+textarea,
+[contenteditable] {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+button {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+/* 마우스로 테스트할 때 커서 */
+[data-draggable] {
+  cursor: grab;
+}
+
+[data-draggable]:active {
+  cursor: grabbing;
+}
+
+/* 터치 기기에서는 숨기고, 마우스·트랙패드가 있는 기기(맥)에서만 보이는 요소 */
+.mouse-only {
+  display: none !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .mouse-only {
+    display: revert !important;
+  }
+}
+
+/* 가로 스크롤 목록 — 세로 방향 손짓은 드래그 등 다른 제스처에 넘긴다 */
+.scroll-x {
+  overflow-x: auto;
+  overflow-y: hidden;
+  touch-action: pan-x;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+
+/* 세로 스크롤 목록 */
+.scroll-y {
+  overflow-x: hidden;
+  overflow-y: auto;
+  touch-action: pan-y;
+  overscroll-behavior-y: contain;
+  scrollbar-width: none;
+}
+
+.scroll-x::-webkit-scrollbar,
+.scroll-y::-webkit-scrollbar {
+  display: none;
+}

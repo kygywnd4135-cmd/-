@@ -1,0 +1,151 @@
+/* 오늘의 스티커 완성 — 값은 Figma 1500:14324 (본체) / 1500:9189 (모듈) 그대로 */
+
+.screen {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #f8f6f7;
+}
+
+/* ── 작은 화면 ── */
+
+/* "Today’s Sticker" (151.75, 80.24) 334×58 */
+.smallTitle {
+  position: absolute;
+  top: 80.24px;
+  left: 151.75px;
+  width: 334px;
+  height: 58px;
+  max-width: none;
+}
+
+/* (225, 168) Medium 15 */
+.smallSub {
+  position: absolute;
+  top: 168px;
+  left: 225px;
+  margin: 0;
+  color: #000;
+  font-family: var(--font-ko);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+/* ── 큰 화면 ── */
+
+/* "오늘의 스티커 완성!" (265, 48) 14 / 40 — 가운데 319 */
+.done {
+  position: absolute;
+  top: 48px;
+  left: 319px;
+  translate: -50% 0;
+  margin: 0;
+  color: #131313;
+  font-family: var(--font-ko);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 40px;
+  white-space: nowrap;
+}
+
+/* 해 준 말 (155, 91) Bold 32 / 40 #00925a — 가운데 319.5 */
+.message {
+  position: absolute;
+  top: 91px;
+  left: 319.5px;
+  translate: -50% 0;
+  width: 560px;
+  margin: 0;
+  color: #00925a;
+  font-family: var(--font-ko);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 40px;
+  text-align: center;
+  white-space: pre-line;
+  word-break: keep-all;
+  text-wrap: balance;
+}
+
+/* 스티커 376.8×313.2 (132, 202) */
+.sticker {
+  position: absolute;
+  top: 202px;
+  left: 132px;
+  width: 376.785px;
+  height: 313.2px;
+  max-width: none;
+}
+
+/* "무서웠던 오늘이, …" (186, 555) SemiBold 20 / 120% — 가운데 319.5 */
+.note {
+  position: absolute;
+  top: 555px;
+  left: 319.5px;
+  translate: -50% 0;
+  margin: 0;
+  color: #000;
+  font-family: var(--font-ko);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  white-space: pre;
+}
+
+/* 아래 띠 (0, 654) 639×96 — 투명 흰 → #999, 배경 흐림 4 */
+.fade {
+  position: absolute;
+  top: 654px;
+  left: 0;
+  width: 639px;
+  height: 96px;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0), #999);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+  pointer-events: none;
+}
+
+/* 버튼 (40, 672) 554×57 검정 모서리 13 */
+.ctaWrap {
+  position: absolute;
+  top: 672px;
+  left: 40px;
+  width: 554px;
+  height: 57px;
+}
+
+.cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 13px;
+  background: #000;
+  color: #fff;
+  font-family: var(--font-ko);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: normal;
+}
+
+/* < 뒤로 (20, 31) */
+.back {
+  position: absolute;
+  top: 21px;
+  left: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 31.38px;
+  height: 37.19px;
+}
+
+.back img {
+  display: block;
+  width: 11.38px;
+  height: 17.19px;
+}

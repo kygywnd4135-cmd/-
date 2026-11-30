@@ -1,0 +1,186 @@
+/* 메인 로비 본체 — 값은 Figma 1500:9782 그대로 */
+
+.board {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+/* 작은 화면에서 무언가 골랐을 때 — 여기를 누르면 붙는다 */
+.board[data-armed] {
+  cursor: copy;
+}
+
+/* 위치만 정한다 (display 는 각 요소 것 그대로 — 말풍선은 flex 로 가운데 정렬) */
+.abs {
+  position: absolute;
+  max-width: none;
+}
+
+/* 눈알 스티커 — 큰 조각 상자 크기 (그림자는 두 조각을 합친 모양에) */
+.eyes {
+  position: relative;
+  filter: drop-shadow(0 4px 2px rgba(0, 0, 0, 0.25));
+}
+
+.eyes img {
+  position: absolute;
+  display: block;
+  max-width: none;
+}
+
+/* 아래쪽 흐림 (Rectangle 1954138877: y 521, 높이 229)
+   Figma: 점점 강해지는 배경 흐림(Progressive, 0 → 12, 높이 25% 지점부터) + 흰색 0 → 10%
+   CSS 는 흐림 한 겹을 25% 지점부터 서서히 드러나게 마스크해서 흉내 낸다 */
+.fadeBlur {
+  position: absolute;
+  top: 521px;
+  left: 0;
+  width: 639px;
+  height: 229px;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 25%, #000 108.5%);
+  mask-image: linear-gradient(to bottom, transparent 25%, #000 108.5%);
+  pointer-events: none;
+}
+
+.fadeWhite1 {
+  position: absolute;
+  top: 521px;
+  left: 0;
+  width: 639px;
+  height: 229px;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.1));
+  pointer-events: none;
+}
+
+/* Rectangle 1954138879: y 618, 높이 132 */
+.fadeWhite2 {
+  position: absolute;
+  top: 618px;
+  left: 0;
+  width: 639px;
+  height: 132px;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0), #fff);
+  pointer-events: none;
+}
+
+/* 월드 — 카메라가 옮기고 키우는 판 (Figma 좌표 그대로, 0,0 기준 확대) */
+.world {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 639px;
+  height: 750px;
+  /* 요소 z-index(잡으면 맨 위로)가 판 밖으로 새어 아래 흐림·버튼 위로 올라오지 않게 */
+  isolation: isolate;
+}
+
+/* 붙인 요소들이 움직이는 판 (콜라주 위) */
+.placedCanvas {
+  position: absolute;
+  inset: 0;
+}
+
+/* 붙인 요소 — TransformItem 의 원점(중심)에 가운데 맞춤 */
+.placed {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* 길게 누르면 나오는 지우기 버튼 — 요소 오른쪽 위 모서리 (화면 밖에 걸리면 보이는 모서리로) */
+.deleteWrap {
+  position: absolute;
+  z-index: 1;
+}
+
+.deleteWrap[data-corner='tr'] {
+  top: -14px;
+  right: -14px;
+}
+
+.deleteWrap[data-corner='tl'] {
+  top: -14px;
+  left: -14px;
+}
+
+.deleteWrap[data-corner='br'] {
+  bottom: -14px;
+  right: -14px;
+}
+
+.deleteWrap[data-corner='bl'] {
+  bottom: -14px;
+  left: -14px;
+}
+
+.deleteButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 2px solid var(--c-white);
+  border-radius: 50%;
+  background: var(--c-ink);
+  color: var(--c-white);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+/* 메인버튼 (204, 651) */
+.mainButton {
+  position: absolute;
+  top: 651px;
+  left: 204px;
+  width: 231px;
+}
+
+/* 동그란 달력 버튼 (560, 651) 60×60 */
+.gridButton {
+  position: absolute;
+  top: 651px;
+  left: 560px;
+  width: 60px;
+  height: 60px;
+  border: 1px solid var(--c-line);
+  border-radius: 100px;
+  background: var(--c-ink);
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+}
+
+.gridButton img {
+  position: absolute;
+  width: 10.887px;
+  height: 10.887px;
+  transform: translate(-50%, -50%);
+}
+
+/* 편집 중인 요소 테두리 */
+.editOutline {
+  position: absolute;
+  inset: -6px;
+  border: 2px solid var(--c-ink);
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+/* 크기·회전 손잡이 (기본 오른쪽 아래) */
+.handle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 2px solid var(--c-ink);
+  border-radius: 50%;
+  background: var(--c-white);
+  color: var(--c-ink);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  cursor: grab;
+  touch-action: none;
+}

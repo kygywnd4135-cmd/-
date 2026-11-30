@@ -1,0 +1,24 @@
+.canvas {
+  position: relative;
+  touch-action: none;
+}
+
+.item {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 50% 50%;
+  cursor: grab;
+}
+
+.item:active {
+  cursor: grabbing;
+}
+
+.lift {
+  transition: filter 0.15s;
+}
+
+.lift[data-active] {
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.22));
+}
