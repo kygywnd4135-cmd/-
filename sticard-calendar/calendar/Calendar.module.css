@@ -1,0 +1,172 @@
+/* 달력뷰 — 값은 Figma 1500:6327 (모듈) / 1500:11731 (본체) 그대로 */
+
+.screen {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+/* ── 작은 화면 ─────────────────────────── */
+
+.small {
+  background: #f8f6f7;
+}
+
+/* "2026" Jaro 40, 가운데 (281, 42) 77×50 */
+.year {
+  position: absolute;
+  top: 42px;
+  left: 0;
+  width: 639px;
+  margin: 0;
+  color: #000;
+  font-family: var(--font-display);
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 50px;
+  text-align: center;
+}
+
+/* "11" Jaro 128, 가운데 (281, 58) 77×160 */
+.month {
+  position: absolute;
+  top: 58px;
+  left: 0;
+  width: 639px;
+  margin: 0;
+  color: #000;
+  font-family: var(--font-display);
+  font-size: 128px;
+  font-weight: 400;
+  line-height: 160px;
+  text-align: center;
+  pointer-events: none;
+}
+
+/* 점 화살표: 왼쪽 (235, 132), 오른쪽 (392.38, 132), 11.38×17.19 — 누르는 자리는 48×48 */
+.arrow {
+  position: absolute;
+  top: 116.4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+.arrowPrev {
+  left: 216.69px;
+}
+
+.arrowNext {
+  left: 374.07px;
+}
+
+/* ── 큰 화면 ─────────────────────────── */
+
+.main {
+  background: #dfdfdf;
+}
+
+/* 요일 S M T W T F S — y 19, Pretendard 11, 칸 가운데 */
+.weekdays {
+  position: absolute;
+  top: 19px;
+  left: 10.03px;
+  display: flex;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.weekday {
+  width: 81.714px;
+  color: #000;
+  font-family: var(--font-ko);
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 13px;
+  text-align: center;
+}
+
+/* 칸 영역 (10.03, 47) 620×589 — 넘기기 받는 곳 */
+.gridArea {
+  position: absolute;
+  top: 47px;
+  left: 10.03px;
+  width: 620px;
+  height: 589px;
+}
+
+.monthLayer {
+  position: absolute;
+  inset: 0;
+}
+
+/* 날짜 칸 81.71×(113), radius 8, 기본 #f3eff1 */
+.day {
+  position: absolute;
+  width: 81.714px;
+  border-radius: 8px;
+  background: #f3eff1;
+}
+
+/* 날짜 숫자 — 위 4px, Pretendard 10, 가운데 */
+.dayNumber {
+  position: absolute;
+  top: 4px;
+  left: 0;
+  width: 100%;
+  color: #000;
+  font-family: var(--font-ko);
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 12px;
+  text-align: center;
+}
+
+.sticker {
+  position: absolute;
+  transform-origin: 0 0;
+  pointer-events: none;
+}
+
+/* 아래 흰 흐림 (Rectangle 1954138879: y 618, 높이 132) */
+.fadeWhite {
+  position: absolute;
+  top: 618px;
+  left: 0;
+  width: 639px;
+  height: 132px;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0), #fff);
+  pointer-events: none;
+}
+
+.mainButton {
+  position: absolute;
+  top: 651px;
+  left: 204px;
+  width: 231px;
+}
+
+/* 동그란 격자 버튼 (560, 651) 60×60 — 로비와 같은 모양, 누르면 로비로 */
+.gridButton {
+  position: absolute;
+  top: 651px;
+  left: 560px;
+  width: 60px;
+  height: 60px;
+  border: 1px solid var(--c-line);
+  border-radius: 100px;
+  background: var(--c-ink);
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+}
+
+.gridButton img {
+  position: absolute;
+  width: 10.887px;
+  height: 10.887px;
+  transform: translate(-50%, -50%);
+}

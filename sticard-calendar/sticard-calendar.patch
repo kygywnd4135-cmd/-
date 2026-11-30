@@ -1,0 +1,656 @@
+From 08c22fff841182ed876fc3639ae73be8dc28400c Mon Sep 17 00:00:00 2001
+From: kygywnd4135-cmd <kygywnd4135-cmd@users.noreply.github.com>
+Date: Mon, 30 Nov 2026 20:33:59 +0000
+Subject: [PATCH] =?UTF-8?q?=EB=8B=AC=EB=A0=A5=EB=B7=B0=20=ED=99=94?=
+ =?UTF-8?q?=EB=A9=B4=20=EA=B5=AC=ED=98=84=20(#/calendar)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+- 작은 화면: 연도·월 + 점 화살표로 이전/다음 달
+- 큰 화면: 날짜 칸별 색·스티커 (Figma 1500:11731 값 그대로), 좌우 넘기기로 달 이동
+- registry 의 calendar placeholder 를 실제 화면으로 교체
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01C4oV3tztUB7HHoAgYtCu4A
+---
+ README.md                               |  12 ++
+ src/scenes/calendar/Calendar.module.css | 172 ++++++++++++++++++++++++
+ src/scenes/calendar/CalendarMain.tsx    | 138 +++++++++++++++++++
+ src/scenes/calendar/CalendarSmall.tsx   |  49 +++++++
+ src/scenes/calendar/DotChevron.tsx      |  26 ++++
+ src/scenes/calendar/calendarData.ts     | 134 ++++++++++++++++++
+ src/scenes/calendar/calendarStore.ts    |  21 +++
+ src/scenes/registry.ts                  |   5 +-
+ 8 files changed, 556 insertions(+), 1 deletion(-)
+ create mode 100644 src/scenes/calendar/Calendar.module.css
+ create mode 100644 src/scenes/calendar/CalendarMain.tsx
+ create mode 100644 src/scenes/calendar/CalendarSmall.tsx
+ create mode 100644 src/scenes/calendar/DotChevron.tsx
+ create mode 100644 src/scenes/calendar/calendarData.ts
+ create mode 100644 src/scenes/calendar/calendarStore.ts
+
+diff --git a/README.md b/README.md
+index 367797f..a0e03da 100644
+--- a/README.md
++++ b/README.md
+@@ -65,6 +65,18 @@ npm run ios          # 아이패드 앱(Capacitor)으로 빌드하고 Xcode 열
+ - 움직임 숫자: `src/scenes/lobby/lobbyMotion.ts` 의 `select`, 붙이는 크기·기울기: `boardData.ts` 의 `PLACE_SIZE`,
+   카메라 한계(확대 범위·이동 범위): `boardCamera.ts` 의 `CAMERA_LIMIT`
+ 
++## 달력뷰 (`#/calendar`)
++
++메인 로비 오른쪽 아래 동그란 격자 버튼 → 이 화면. 작은 화면은 연도·월, 큰 화면은 그 달의 날짜 칸.
++
++- 날짜 칸마다 그날의 색과 스티커 (Figma 스티커 크롭 그대로). 앞뒤 달 날짜는 흐리게 (칸 30%, 스티커 20%)
++- 작은 화면 양옆 점 화살표, 또는 큰 화면을 좌우로 넘기면 이전·다음 달 (마우스: 끌어서 넘기기)
++- 달에 따라 4~6줄 — 칸 영역 높이는 그대로, 줄 높이를 나눠 쓴다. 6줄이면 스티커도 같이 줄어든다
++- "오늘의 이야기 확인" → 오늘의 키워드, 격자 버튼 → 메인 로비
++- 날짜별 색·스티커: `src/scenes/calendar/calendarData.ts` 의 `CALENDAR_ENTRIES` (키 `YYYY-MM-DD`, 스티커 위치는 칸 왼쪽 위 기준이라
++  요일이 바뀌어도 칸을 따라감). 처음 보여 줄 달은 `DEFAULT_MONTH` (Figma 예시가 있는 2026년 11월)
++- Figma 는 11월 1일이 목요일로 그려져 있지만 실제 2026년 11월 1일은 일요일 — 실제 요일대로 그린다
++
+ ## 오늘의 키워드 정리 (`#/keywords`)
+ 
+ 메인 로비 "오늘의 이야기 확인" → 이 화면. 작은 화면은 생각 종류별 개수, 큰 화면은 생각 동그라미.
+diff --git a/src/scenes/calendar/Calendar.module.css b/src/scenes/calendar/Calendar.module.css
+new file mode 100644
+index 0000000..dea851f
+--- /dev/null
++++ b/src/scenes/calendar/Calendar.module.css
+@@ -0,0 +1,172 @@
++/* 달력뷰 — 값은 Figma 1500:6327 (모듈) / 1500:11731 (본체) 그대로 */
++
++.screen {
++  position: absolute;
++  inset: 0;
++  overflow: hidden;
++}
++
++/* ── 작은 화면 ─────────────────────────── */
++
++.small {
++  background: #f8f6f7;
++}
++
++/* "2026" Jaro 40, 가운데 (281, 42) 77×50 */
++.year {
++  position: absolute;
++  top: 42px;
++  left: 0;
++  width: 639px;
++  margin: 0;
++  color: #000;
++  font-family: var(--font-display);
++  font-size: 40px;
++  font-weight: 400;
++  line-height: 50px;
++  text-align: center;
++}
++
++/* "11" Jaro 128, 가운데 (281, 58) 77×160 */
++.month {
++  position: absolute;
++  top: 58px;
++  left: 0;
++  width: 639px;
++  margin: 0;
++  color: #000;
++  font-family: var(--font-display);
++  font-size: 128px;
++  font-weight: 400;
++  line-height: 160px;
++  text-align: center;
++  pointer-events: none;
++}
++
++/* 점 화살표: 왼쪽 (235, 132), 오른쪽 (392.38, 132), 11.38×17.19 — 누르는 자리는 48×48 */
++.arrow {
++  position: absolute;
++  top: 116.4px;
++  display: flex;
++  align-items: center;
++  justify-content: center;
++  width: 48px;
++  height: 48px;
++  padding: 0;
++  border: 0;
++  background: none;
++}
++
++.arrowPrev {
++  left: 216.69px;
++}
++
++.arrowNext {
++  left: 374.07px;
++}
++
++/* ── 큰 화면 ─────────────────────────── */
++
++.main {
++  background: #dfdfdf;
++}
++
++/* 요일 S M T W T F S — y 19, Pretendard 11, 칸 가운데 */
++.weekdays {
++  position: absolute;
++  top: 19px;
++  left: 10.03px;
++  display: flex;
++  gap: 8px;
++  pointer-events: none;
++}
++
++.weekday {
++  width: 81.714px;
++  color: #000;
++  font-family: var(--font-ko);
++  font-size: 11px;
++  font-weight: 400;
++  line-height: 13px;
++  text-align: center;
++}
++
++/* 칸 영역 (10.03, 47) 620×589 — 넘기기 받는 곳 */
++.gridArea {
++  position: absolute;
++  top: 47px;
++  left: 10.03px;
++  width: 620px;
++  height: 589px;
++}
++
++.monthLayer {
++  position: absolute;
++  inset: 0;
++}
++
++/* 날짜 칸 81.71×(113), radius 8, 기본 #f3eff1 */
++.day {
++  position: absolute;
++  width: 81.714px;
++  border-radius: 8px;
++  background: #f3eff1;
++}
++
++/* 날짜 숫자 — 위 4px, Pretendard 10, 가운데 */
++.dayNumber {
++  position: absolute;
++  top: 4px;
++  left: 0;
++  width: 100%;
++  color: #000;
++  font-family: var(--font-ko);
++  font-size: 10px;
++  font-weight: 400;
++  line-height: 12px;
++  text-align: center;
++}
++
++.sticker {
++  position: absolute;
++  transform-origin: 0 0;
++  pointer-events: none;
++}
++
++/* 아래 흰 흐림 (Rectangle 1954138879: y 618, 높이 132) */
++.fadeWhite {
++  position: absolute;
++  top: 618px;
++  left: 0;
++  width: 639px;
++  height: 132px;
++  background: linear-gradient(to bottom, rgba(255, 255, 255, 0), #fff);
++  pointer-events: none;
++}
++
++.mainButton {
++  position: absolute;
++  top: 651px;
++  left: 204px;
++  width: 231px;
++}
++
++/* 동그란 격자 버튼 (560, 651) 60×60 — 로비와 같은 모양, 누르면 로비로 */
++.gridButton {
++  position: absolute;
++  top: 651px;
++  left: 560px;
++  width: 60px;
++  height: 60px;
++  border: 1px solid var(--c-line);
++  border-radius: 100px;
++  background: var(--c-ink);
++  box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
++}
++
++.gridButton img {
++  position: absolute;
++  width: 10.887px;
++  height: 10.887px;
++  transform: translate(-50%, -50%);
++}
+diff --git a/src/scenes/calendar/CalendarMain.tsx b/src/scenes/calendar/CalendarMain.tsx
+new file mode 100644
+index 0000000..5b36f32
+--- /dev/null
++++ b/src/scenes/calendar/CalendarMain.tsx
+@@ -0,0 +1,138 @@
++import { AnimatePresence, motion } from 'motion/react'
++import { PillButton } from '../../components/PillButton'
++import { useFlow } from '../../flow/flowStore'
++import { cx } from '../../lib/cx'
++import { StickerCrop } from '../../stickers'
++import { Pressable } from '../../touch/Pressable'
++import { useSwipe } from '../../touch/useSwipe'
++import gridBl from '../lobby/assets/board/grid-bl.svg'
++import gridBr from '../lobby/assets/board/grid-br.svg'
++import gridTl from '../lobby/assets/board/grid-tl.svg'
++import gridTr from '../lobby/assets/board/grid-tr.svg'
++import { buildMonth, WEEKDAYS, type CalendarCell } from './calendarData'
++import { useCalendar } from './calendarStore'
++import styles from './Calendar.module.css'
++
++/** Figma 칸 배치: 81.71×113, 가로 간격 8, 세로 간격 6, 칸 영역 높이 589 (5줄 기준) */
++const CELL_W = 81.714
++const COL_STEP = CELL_W + 8
++const ROW_GAP = 6
++const AREA_H = 589
++const FIGMA_ROW_H = 113
++
++/**
++ * 달력뷰 — 큰 화면(본체). Figma "달력뷰" (1500:11731).
++ * 날짜 칸마다 그날의 색과 스티커. 좌우로 넘기면 이전/다음 달 (작은 화면 화살표와 같음).
++ * 달에 따라 4~6줄 — 칸 영역 높이는 그대로 두고 줄 높이를 나눈다.
++ */
++export function CalendarMain() {
++  const go = useFlow((s) => s.go)
++  const year = useCalendar((s) => s.year)
++  const month = useCalendar((s) => s.month)
++  const direction = useCalendar((s) => s.direction)
++  const shift = useCalendar((s) => s.shift)
++  const { swipeHandlers } = useSwipe({
++    axis: 'x',
++    onSwipe: (dir) => {
++      if (dir === 'left') shift(1)
++      else if (dir === 'right') shift(-1)
++    },
++  })
++
++  const rows = buildMonth(year, month)
++  const rowH = (AREA_H - (rows.length - 1) * ROW_GAP) / rows.length
++  // 줄이 6개라 칸이 낮아지면 스티커도 같이 줄인다 (4줄로 커질 때는 Figma 크기 그대로)
++  const stickerScale = Math.min(1, rowH / FIGMA_ROW_H)
++  const cells = rows.flatMap((row, r) =>
++    row.map((cell, c) => ({ cell, left: c * COL_STEP, top: r * (rowH + ROW_GAP) })),
++  )
++
++  return (
++    <div className={cx(styles.screen, styles.main)}>
++      <div className={styles.weekdays}>
++        {WEEKDAYS.map((w, i) => (
++          <span key={i} className={styles.weekday}>
++            {w}
++          </span>
++        ))}
++      </div>
++
++      <div className={styles.gridArea} {...swipeHandlers}>
++        <AnimatePresence initial={false} custom={direction}>
++          <motion.div
++            key={`${year}-${month}`}
++            className={styles.monthLayer}
++            custom={direction}
++            variants={{
++              enter: (d: number) => ({ x: d * 60, opacity: 0 }),
++              center: { x: 0, opacity: 1 },
++              exit: (d: number) => ({ x: d * -60, opacity: 0 }),
++            }}
++            initial="enter"
++            animate="center"
++            exit="exit"
++            transition={{ duration: 0.26, ease: [0.2, 0.8, 0.2, 1] }}
++          >
++            {cells.map(({ cell, left, top }) => (
++              <DayCell key={cell.key} cell={cell} left={left} top={top} height={rowH} />
++            ))}
++            {/* 스티커는 칸 밖으로 삐져나오므로 모든 칸 위에 따로 그린다 */}
++            {cells.map(({ cell, left, top }) => (
++              <DayStickerView key={cell.key} cell={cell} left={left} top={top} scale={stickerScale} />
++            ))}
++          </motion.div>
++        </AnimatePresence>
++      </div>
++
++      <div className={styles.fadeWhite} />
++
++      <PillButton className={styles.mainButton} onPress={() => go('keywords')}>
++        오늘의 이야기 확인
++      </PillButton>
++      <Pressable className={styles.gridButton} aria-label="메인 로비로" onPress={() => go('lobby')}>
++        <img src={gridTl} alt="" style={{ left: 21.44, top: 20.44 }} />
++        <img src={gridTr} alt="" style={{ left: 37.18, top: 20.44 }} />
++        <img src={gridBl} alt="" style={{ left: 21.44, top: 36.18 }} />
++        <img src={gridBr} alt="" style={{ left: 37.18, top: 36.18 }} />
++      </Pressable>
++    </div>
++  )
++}
++
++function DayCell({ cell, left, top, height }: { cell: CalendarCell; left: number; top: number; height: number }) {
++  return (
++    <div
++      className={styles.day}
++      style={{
++        left,
++        top,
++        height,
++        background: cell.entry?.color,
++        // 앞뒤 달 날짜는 흐리게 (Figma 30%)
++        opacity: cell.inMonth ? 1 : 0.3,
++      }}
++    >
++      <span className={styles.dayNumber}>{cell.day}</span>
++    </div>
++  )
++}
++
++function DayStickerView({ cell, left, top, scale }: { cell: CalendarCell; left: number; top: number; scale: number }) {
++  const s = cell.entry?.sticker
++  if (!s) return null
++  return (
++    <div
++      className={styles.sticker}
++      style={{
++        left: left + s.x * scale,
++        top: top + s.y * scale,
++        // Figma 회전은 반시계가 + → CSS 는 부호 반대. 상자 왼쪽 위 기준으로 돈다
++        transform: `scale(${scale}) rotate(${-(s.rotation ?? 0)}deg)`,
++        // 앞뒤 달 날짜의 스티커는 더 흐리게 (Figma 20%)
++        opacity: cell.inMonth ? 1 : 0.2,
++      }}
++    >
++      <StickerCrop id={s.id} crop={s.crop} width={s.w} height={s.h} />
++    </div>
++  )
++}
+diff --git a/src/scenes/calendar/CalendarSmall.tsx b/src/scenes/calendar/CalendarSmall.tsx
+new file mode 100644
+index 0000000..df082bd
+--- /dev/null
++++ b/src/scenes/calendar/CalendarSmall.tsx
+@@ -0,0 +1,49 @@
++import { AnimatePresence, motion } from 'motion/react'
++import { GridBackground } from '../../components/GridBackground'
++import { cx } from '../../lib/cx'
++import { Pressable } from '../../touch/Pressable'
++import { useCalendar } from './calendarStore'
++import { DotChevron } from './DotChevron'
++import styles from './Calendar.module.css'
++
++/**
++ * 달력뷰 — 작은 화면(모듈). Figma "모듈 - 달력뷰" (1500:6327).
++ * 연도 + 큰 월 숫자, 양옆 점 화살표로 이전/다음 달.
++ */
++export function CalendarSmall() {
++  const year = useCalendar((s) => s.year)
++  const month = useCalendar((s) => s.month)
++  const direction = useCalendar((s) => s.direction)
++  const shift = useCalendar((s) => s.shift)
++
++  return (
++    <div className={cx(styles.screen, styles.small)}>
++      <GridBackground offsetX={19.56} offsetY={40.85} />
++      <p className={styles.year}>{year}</p>
++      <AnimatePresence initial={false} custom={direction}>
++        <motion.p
++          key={`${year}-${month}`}
++          className={styles.month}
++          custom={direction}
++          variants={{
++            enter: (d: number) => ({ y: d * 24, opacity: 0 }),
++            center: { y: 0, opacity: 1 },
++            exit: (d: number) => ({ y: d * -24, opacity: 0 }),
++          }}
++          initial="enter"
++          animate="center"
++          exit="exit"
++          transition={{ duration: 0.22, ease: [0.2, 0.8, 0.2, 1] }}
++        >
++          {month}
++        </motion.p>
++      </AnimatePresence>
++      <Pressable className={cx(styles.arrow, styles.arrowPrev)} aria-label="이전 달" onPress={() => shift(-1)}>
++        <DotChevron dir="left" />
++      </Pressable>
++      <Pressable className={cx(styles.arrow, styles.arrowNext)} aria-label="다음 달" onPress={() => shift(1)}>
++        <DotChevron dir="right" />
++      </Pressable>
++    </div>
++  )
++}
+diff --git a/src/scenes/calendar/DotChevron.tsx b/src/scenes/calendar/DotChevron.tsx
+new file mode 100644
+index 0000000..1720a31
+--- /dev/null
++++ b/src/scenes/calendar/DotChevron.tsx
+@@ -0,0 +1,26 @@
++/**
++ * 작은 화면의 점으로 찍은 화살표 (Figma 1500:6624 / 1500:6643, 11.38×17.19, 점 1.7px)
++ * 왼쪽(<) 기준 점 위치 — 오른쪽은 좌우 반전
++ */
++const DOTS: [number, number][] = [
++  [7.74, 0], [9.68, 0], [5.81, 1.94], [7.74, 1.94], [3.87, 3.87], [5.81, 3.87], [1.94, 5.81], [3.87, 5.81],
++  [0, 7.74], [1.94, 7.74], [1.94, 9.68], [3.87, 9.68], [3.87, 11.62], [5.81, 11.62], [5.81, 13.55],
++  [7.74, 13.55], [7.74, 15.49], [9.68, 15.49],
++]
++const R = 0.85
++
++export function DotChevron({ dir, color = '#252525' }: { dir: 'left' | 'right'; color?: string }) {
++  return (
++    <svg
++      width="11.38"
++      height="17.19"
++      viewBox="0 0 11.38 17.19"
++      aria-hidden
++      style={{ display: 'block', transform: dir === 'right' ? 'scaleX(-1)' : undefined }}
++    >
++      {DOTS.map(([x, y], i) => (
++        <circle key={i} cx={x + R} cy={y + R} r={R} fill={color} />
++      ))}
++    </svg>
++  )
++}
+diff --git a/src/scenes/calendar/calendarData.ts b/src/scenes/calendar/calendarData.ts
+new file mode 100644
+index 0000000..e882e8f
+--- /dev/null
++++ b/src/scenes/calendar/calendarData.ts
+@@ -0,0 +1,134 @@
++import type { FigmaCrop } from '../../stickers'
++
++/**
++ * 달력뷰 데이터 — Figma "달력뷰" 본체 1500:11731 / 모듈 1500:6327 값 그대로.
++ *
++ * 날짜별로 칸 색과 붙은 스티커를 적는다. 키는 'YYYY-MM-DD'.
++ * 스티커 위치(x, y)는 **그 날짜 칸 왼쪽 위 기준** (Figma 에서 칸 위치를 뺀 값) 이라
++ * 요일이 바뀌어도 칸을 따라간다.
++ */
++
++/** 처음 열었을 때 보여 줄 달 — Figma 가 2026년 11월이라 예시 데이터도 11월에 있다 */
++export const DEFAULT_MONTH = { year: 2026, month: 11 }
++
++export interface DaySticker {
++  id: string
++  /** Figma 이미지 채우기 imageTransform (시트 크롭) */
++  crop: FigmaCrop
++  /** 칸 왼쪽 위 기준 위치 (회전 전 상자 왼쪽 위, design px) */
++  x: number
++  y: number
++  /** 상자 크기 (회전 전) */
++  w: number
++  h: number
++  /** Figma rotation (도, 반시계 +) */
++  rotation?: number
++}
++
++export interface DayEntry {
++  /** 칸 배경색 — 없으면 기본색 */
++  color?: string
++  sticker?: DaySticker
++}
++
++const crop = (sx: number, tx: number, sy: number, ty: number): FigmaCrop => ({ sx, tx, sy, ty })
++
++export const CALENDAR_ENTRIES: Record<string, DayEntry> = {
++  '2026-10-30': {
++    color: '#c2e9c1',
++    sticker: { id: 'emotion-sleepy', crop: crop(0.193625, 0.079923, 0.13984, 0.539895), x: 10.54, y: 33, w: 67, h: 64 },
++  },
++  '2026-11-03': {
++    color: '#e4bffd',
++    sticker: { id: 'emotion-puzzled', crop: crop(0.241279, 0.050706, 0.139307, 0.758853), x: -10.28, y: 19, w: 105, h: 82 },
++  },
++  '2026-11-06': {
++    color: '#c2e9c1',
++    sticker: { id: 'typo-so-hyped', crop: crop(0.241206, 0.263819, 0.188442, 0.072864), x: -1.43, y: 33, w: 87, h: 68 },
++  },
++  '2026-11-09': {
++    sticker: { id: 'emotion-dizzy', crop: crop(0.193625, 0.397643, 0.13984, 0.538932), x: -4.57, y: 24, w: 87, h: 84 },
++  },
++  '2026-11-11': {
++    color: '#f9dbbb',
++    sticker: { id: 'emotion-angry', crop: crop(0.241279, 0.380447, 0.156918, 0.316267), x: -5, y: 21, w: 101, h: 87 },
++  },
++  '2026-11-13': {
++    color: '#e4bffd',
++    sticker: { id: 'emotion-feeling-blue', crop: crop(0.241279, 0.052607, 0.156918, 0.316267), x: -8.43, y: 21, w: 101, h: 88 },
++  },
++  '2026-11-15': {
++    color: '#fed87c',
++    sticker: {
++      id: 'emotion-finally',
++      crop: crop(0.241279, 0.694767, 0.122093, 0.770349),
++      x: -9.2,
++      y: 20.85,
++      w: 110.29,
++      h: 74.41,
++      rotation: -8.09,
++    },
++  },
++  '2026-11-18': {
++    color: '#ffd5ee',
++    sticker: {
++      id: 'emotion-cheer',
++      crop: crop(0.241279, 0.376995, 0.145513, 0.752689),
++      x: -1.57,
++      y: 4.02,
++      w: 110.29,
++      h: 88.69,
++      rotation: -8.09,
++    },
++  },
++  '2026-11-19': {
++    color: '#46c8ff',
++    sticker: {
++      id: 'emotion-oops',
++      crop: crop(0.241279, 0.699813, 0.139307, 0.545376),
++      x: -14.24,
++      y: 43.07,
++      w: 98.22,
++      h: 75.61,
++      rotation: 15,
++    },
++  },
++  '2026-11-23': { color: '#d0c9cd' },
++}
++
++export const WEEKDAYS = ['S', 'M', 'T', 'W', 'T', 'F', 'S']
++
++export interface CalendarCell {
++  key: string
++  year: number
++  month: number
++  day: number
++  /** 보고 있는 달의 날짜인지 (앞뒤 달 날짜는 흐리게) */
++  inMonth: boolean
++  entry?: DayEntry
++}
++
++const pad = (n: number) => String(n).padStart(2, '0')
++export const dateKey = (y: number, m: number, d: number) => `${y}-${pad(m)}-${pad(d)}`
++
++/** 일요일 시작 달력 칸 — 앞뒤 달 날짜로 주 단위를 채운다 (4~6줄) */
++export function buildMonth(year: number, month: number): CalendarCell[][] {
++  const first = new Date(year, month - 1, 1)
++  const lead = first.getDay()
++  const days = new Date(year, month, 0).getDate()
++  const rows = Math.ceil((lead + days) / 7)
++  const out: CalendarCell[][] = []
++  for (let r = 0; r < rows; r++) {
++    const row: CalendarCell[] = []
++    for (let c = 0; c < 7; c++) {
++      const d = new Date(year, month - 1, 1 - lead + r * 7 + c)
++      const y = d.getFullYear()
++      const m = d.getMonth() + 1
++      const day = d.getDate()
++      const key = dateKey(y, m, day)
++      row.push({ key, year: y, month: m, day, inMonth: m === month, entry: CALENDAR_ENTRIES[key] })
++    }
++    out.push(row)
++  }
++  return out
++}
+diff --git a/src/scenes/calendar/calendarStore.ts b/src/scenes/calendar/calendarStore.ts
+new file mode 100644
+index 0000000..192d8f9
+--- /dev/null
++++ b/src/scenes/calendar/calendarStore.ts
+@@ -0,0 +1,21 @@
++import { create } from 'zustand'
++import { DEFAULT_MONTH } from './calendarData'
++
++/** 달력뷰에서 보고 있는 달 — 작은 화면 화살표 / 큰 화면 좌우 넘기기로 바꾼다 */
++interface CalendarState {
++  year: number
++  month: number
++  /** 1 = 다음 달로, -1 = 이전 달로 (넘어가는 애니메이션 방향) */
++  direction: 1 | -1
++  shift(delta: 1 | -1): void
++}
++
++export const useCalendar = create<CalendarState>((set) => ({
++  ...DEFAULT_MONTH,
++  direction: 1,
++  shift: (delta) =>
++    set((s) => {
++      const d = new Date(s.year, s.month - 1 + delta, 1)
++      return { year: d.getFullYear(), month: d.getMonth() + 1, direction: delta }
++    }),
++}))
+diff --git a/src/scenes/registry.ts b/src/scenes/registry.ts
+index 0318c40..1740c5b 100644
+--- a/src/scenes/registry.ts
++++ b/src/scenes/registry.ts
+@@ -1,5 +1,7 @@
+ import { DEFAULT_SCENE, SCENE_IDS, type SceneId } from '../flow/sceneIds'
+ import { PlaceholderMain, PlaceholderSmall } from './_placeholder/Placeholder'
++import { CalendarMain } from './calendar/CalendarMain'
++import { CalendarSmall } from './calendar/CalendarSmall'
+ import { LobbyMain } from './lobby/LobbyMain'
+ import { LobbySmall } from './lobby/LobbySmall'
+ import { PrequestionMain } from './prequestion/PrequestionMain'
+@@ -46,7 +48,8 @@ export const SCENES: SceneDef[] = [
+     section: 'sticker',
+     figma: { small: '1500:6327', main: '1500:11731' },
+     next: 'keywords',
+-    ...placeholder,
++    Small: CalendarSmall,
++    Main: CalendarMain,
+   },
+ 
+   // ── Today's Keyword ─────────────────────────────────
+-- 
+2.43.0
+
