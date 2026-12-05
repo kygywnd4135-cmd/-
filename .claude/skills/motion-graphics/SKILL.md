@@ -106,6 +106,14 @@ Build it with `mg.js` (cheat sheet in the comment at the top of `kit/mg.js`) and
   - Beat k sits at 0.122 + 0.52174·k s, and bars start on k ≡ 1 (mod 4).
   - The MG slot is the black gap from frame 316 to 1268 (13.17 → 52.83 s, 39.67 s). That runs from k25, a phrase start, to k101, which is 19 bars.
   - If the real MG length differs, recompute the edit; don't stretch.
+- **Dot matrix is this ad's signature.** Halftone/screentone dots run through everything made so far, and the user called it out when flat fills crept in ("도트매트릭스 느낌 적극 활용… 어느순간 다 사라진 느낌"). Every graphic element should carry dots:
+  - two-tone hits → `verse.halftone` reprints
+  - shards and bars → flat colour + screentone dots (see `toned()` in `edit/build_k7_hit4.py`)
+  - backgrounds → `dots_alpha` textures
+- **Triptych rules (S6→S7 feedback):**
+  - Treat the three panels as ONE picture. Never single out the centre panel (red cap): no dimming the sides, no bursts from behind it.
+  - Never let anything crack or burst out of the gutters between panels ("이음새에서 나오는게 어색", "가운데 금 밤티").
+  - Thin vertical zigzags read as cracks, so slash diagonally.
 - **History:**
   - An earlier Spider-Verse-style transition in this ad was rolled back. Show a short test (contact sheet or 3–4 s clip) before committing a whole section.
   - The lightning-shard S6→S7 transition (`edit/build_k7_hit2.py`) is the house version of the comic-burst hop.
