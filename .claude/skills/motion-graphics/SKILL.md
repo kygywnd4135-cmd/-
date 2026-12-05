@@ -102,10 +102,12 @@ Build it with `mg.js` (cheat sheet in the comment at the top of `kit/mg.js`) and
   - `verse.INK` has `deep/violet/orange/lavender/lime`, and the `meme` hop style uses the intro palette.
 - **The MEmE. logo** (e.g. `edit/join_typo15_B/0230.png` in the scratchpad) is the natural star of the multiverse treatment. The verse demo was tested on it.
 - **Handwriting is the product.** A stroke being written can be the "stable" element that hops universes.
+- **The service UI (for the MG section):** read `references/sticard-ui.md` first. It has the 6-step flow (pen diary → AI keywords → comic story → cheer the character → AI sticker → mood-board lobby), every screen's Figma node ID, colours, and how the app's own halftone loaders tie into the dot-matrix look.
 - **Timing (edit B, 24 fps, BGM3 115 BPM):**
   - Beat k sits at 0.122 + 0.52174·k s, and bars start on k ≡ 1 (mod 4).
   - The MG slot is the black gap from frame 316 to 1268 (13.17 → 52.83 s, 39.67 s). That runs from k25, a phrase start, to k101, which is 19 bars.
   - If the real MG length differs, recompute the edit; don't stretch.
+  - **Edit C (current, under 1 minute):** the MG slot is 852 frames (35.49 s, 13.17 → 48.67 s, 17 bars); the music jumps from beat 61 to beat 69 inside the quiet breakdown (`music/build_bgm3_C.py`). Total 59.54 s. The assignment requires under 1 minute.
 - **Dot matrix is this ad's signature.** Halftone/screentone dots run through everything made so far, and the user called it out when flat fills crept in ("도트매트릭스 느낌 적극 활용… 어느순간 다 사라진 느낌"). Every graphic element should carry dots:
   - two-tone hits → `verse.halftone` reprints
   - shards and bars → flat colour + screentone dots (see `toned()` in `edit/build_k7_hit4.py`)
