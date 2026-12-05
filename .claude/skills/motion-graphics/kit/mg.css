@@ -1,0 +1,52 @@
+/* MG kit base styles. Scene px = video px (1920×1080 by default). */
+@font-face { font-family: 'Pretendard'; src: url('fonts/Pretendard-Medium.otf'); font-weight: 500; }
+@font-face { font-family: 'Pretendard'; src: url('fonts/Pretendard-SemiBold.otf'); font-weight: 600; }
+@font-face { font-family: 'Pretendard'; src: url('fonts/Pretendard-Bold.otf'); font-weight: 700; }
+
+:root {
+  /* gradient-word colours (one highlighted word per line, like "All siloed") */
+  --g1: #7b5cff; --g2: #f08a30;
+  --ink: #111018; --paper: #f7f7fb;
+}
+html, body { margin: 0; background: #000; overflow: hidden; }
+#stage {
+  position: relative; overflow: hidden; background: var(--paper); color: var(--ink);
+  font-family: 'Pretendard', 'Inter', 'Noto Sans KR', sans-serif; font-weight: 500;
+  letter-spacing: -0.02em; -webkit-font-smoothing: antialiased;
+}
+.layer { position: absolute; inset: 0; }
+.center { display: flex; align-items: center; justify-content: center; text-align: center; }
+.abs { position: absolute; }
+
+/* split() output */
+.mg-ch { display: inline-block; white-space: pre; }
+.mg-caret { display: inline-block; width: 0.055em; height: 0.95em; margin-left: 0.05em; background: currentColor; vertical-align: -0.1em; border-radius: 1px; }
+
+/* gradient word */
+.grad { background-image: linear-gradient(90deg, var(--g1), var(--g2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* frosted glass card / prompt bar */
+.glass {
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(28px) saturate(1.5); -webkit-backdrop-filter: blur(28px) saturate(1.5);
+  border: 1.5px solid rgba(255, 255, 255, 0.55); border-radius: 28px;
+  box-shadow: 0 24px 70px rgba(40, 20, 90, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+.glass.dark {
+  background: rgba(20, 10, 40, 0.32); border-color: rgba(255, 255, 255, 0.16);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+
+/* white pill with a soft rainbow halo ("It's live") */
+.pill-glow { position: relative; background: #fff; border-radius: 999px; padding: 0.35em 1.1em; }
+.pill-glow::before {
+  content: ''; position: absolute; inset: -14px; border-radius: inherit; z-index: -1; filter: blur(22px);
+  background: conic-gradient(from 200deg, #7fe7f2, #a9c5ff, #c9a7f5, #ffc9b5, #7fe7f2);
+}
+
+/* 3D parent for tilted panels */
+.mg-3d { perspective: 1600px; transform-style: preserve-3d; }
+
+/* halftone dot texture (overlay on gradients — the refs are never perfectly flat) */
+.mg-dots { background-image: radial-gradient(rgba(255, 255, 255, 0.28) 1px, transparent 1.5px); background-size: 7px 7px; mix-blend-mode: overlay; pointer-events: none; }
+.mg-vignette { background: radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, 0.45)); pointer-events: none; }

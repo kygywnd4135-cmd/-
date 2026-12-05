@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>MG template</title>
+<link rel="stylesheet" href="mg.css">
+<style>
+  /* scene-specific styles — all sizes in video px */
+  #bgLight, #bgDark { will-change: background; }
+  .line { font-size: 104px; font-weight: 600; letter-spacing: -0.035em; }
+  #prompt { left: 50%; top: 50%; width: 980px; height: 112px; margin: -56px 0 0 -490px;
+            display: flex; align-items: center; padding: 0 30px 0 44px; box-sizing: border-box; }
+  #promptText { flex: 1; font-size: 38px; color: #2a2440; }
+  #send { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg, var(--g1), var(--g2));
+          box-shadow: 0 6px 24px rgba(123, 92, 255, 0.45); }
+  #big { font-size: 150px; font-weight: 700; color: #fff; letter-spacing: -0.04em; --g1: #d6c4ec; --g2: #ffb26b; }
+  .dot { position: absolute; width: 74px; height: 74px; border-radius: 22px; }
+  #sw { position: absolute; left: 50%; top: 50%; margin: 70px 0 0 -330px; overflow: visible; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <!-- shot 1–2: light pastel -->
+  <div id="light" class="layer">
+    <div id="bgLight" class="layer"></div>
+    <div class="layer mg-dots" style="opacity:.5"></div>
+    <div id="l1" class="layer center line">손으로 쓴&nbsp;<span class="grad">한 줄</span>이</div>
+    <div class="layer mg-3d">
+      <div id="prompt" class="abs glass"><div id="promptText">토끼 스티커 만들어줘</div><div id="send"></div></div>
+    </div>
+  </div>
+  <!-- shot 3: dark glow, revealed through an iris from the send button -->
+  <div id="dark" class="layer">
+    <div id="bgDark" class="layer"></div>
+    <div class="layer mg-dots" style="opacity:.35"></div>
+    <div class="dot" style="background:#f08a30"></div><div class="dot" style="background:#d6c4ec"></div>
+    <div class="dot" style="background:#7b5cff"></div><div class="dot" style="background:#ffd2ad"></div>
+    <div class="dot" style="background:#fff"></div>
+    <div id="big" class="layer center">스티커가&nbsp;<span class="grad">된다</span></div>
+    <svg id="sw" width="660" height="80" viewBox="0 0 660 80">
+      <path id="swash" d="M10 52 C 140 20, 260 70, 380 40 S 600 18, 650 34" fill="none" stroke="#f08a30" stroke-width="10" stroke-linecap="round"/>
+    </svg>
+  </div>
+</div>
+<script src="mg.js"></script>
+<script>
+  MG.grid({ bpm: 115, offset: 0.122 });          // the ad's BGM3 grid; MG.beat(k) = seconds
+  const $ = s => document.querySelector(s);
+  const L1 = $('#l1'), P = $('#prompt'), PT = $('#promptText'), BIG = $('#big');
+  const dots = [...document.querySelectorAll('.dot')];
+  let l1, big;
+
+  MG.scene({
+    w: 1920, h: 1080, fps: 24, dur: 6,
+    setup() { l1 = MG.split(L1); big = MG.split(BIG); MG.split(PT); },
+    render(t) {
+      // backgrounds drift all the time — the refs never sit on a dead flat colour
+      MG.mesh($('#bgLight'), t, MG.pal.memeLight, { seed: 2 });
+      MG.mesh($('#bgDark'), t, MG.pal.meme, { seed: 5, size: 48 });
+
+      // shot 1 (0.2–1.9): blur-in line, gradient key word; then words fall apart into blur
+      MG.blurIn(l1, t, 0.2, { stagger: 0.045, dur: 0.6 });
+      MG.blurOut(l1, t, 1.55, { how: 'center', stagger: 0.025, dx: 0, dy: -0.15 });
+
+      // shot 2 (1.8–3.3): glass prompt bar tilts in from depth, types, button pulses
+      MG.keys(P, t, [[1.8, { o: 0, rx: 38, z: -420, y: 80, blur: 14 }],
+                     [2.45, { o: 1, rx: 0, z: 0, y: 0, blur: 0 }, 'outExpo']]);
+      MG.type(PT, t, 2.25, { cps: 15, caretOff: 3.2 });
+      MG.keys($('#send'), t, [[3.05, { s: 1 }], [3.15, { s: 0.86 }, 'outQuad'], [3.3, { s: 1.08 }, 'outBack']]);
+
+      // shot 3 (3.25–6): iris opens from the send button into the dark glow
+      MG.iris($('#dark'), t, 3.25, 0.5, { cx: 960 + 490 - 30 - 32, cy: 540, e: 'inOutExpo' });
+      MG.scatter(big, t, 3.6, { dur: 0.85, spread: 1.6, seed: 11 });
+      MG.orbit(dots, t, { rx: 640, ry: 230, speed: 0.06, depth: 0.4 });
+      dots.forEach((d, i) => MG.tween(d, t, 3.5 + i * 0.06, 0.5, { o: 0 }, { o: 1 }));
+      MG.drawOn($('#swash'), t, 4.4, 0.7);
+    },
+  });
+</script>
+</body>
+</html>

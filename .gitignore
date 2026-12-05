@@ -6,4 +6,5 @@ dev-dist
 .vite
 
 # Claude Code 로컬 설정
-.claude/
+.claude/*
+!.claude/skills/
