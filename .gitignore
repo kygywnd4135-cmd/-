@@ -8,3 +8,4 @@ dev-dist
 # Claude Code 로컬 설정
 .claude/*
 !.claude/skills/
+__pycache__/
