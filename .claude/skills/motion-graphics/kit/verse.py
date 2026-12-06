@@ -256,7 +256,7 @@ def torn_rects(W, H, colors, n=9, seed=0):
 
 
 # ── the universe hop ────────────────────────────────────────────────────────
-STYLES = ('comic', 'punk', 'riso', 'ink', 'acid', 'rings', 'meme')
+STYLES = ('comic', 'punk', 'riso', 'ink', 'acid', 'rings', 'meme', 'blk')
 
 
 def hop(a, style, seed=0, mask=None, cx=None, cy=None):
@@ -314,6 +314,12 @@ def hop(a, style, seed=0, mask=None, cx=None, cy=None):
         bg = tritone(a, INK['deep'], INK['violet'], INK['orange'])
         bg = over(bg, starburst(W, H, cx, cy, H * 0.2, H * 0.8, 16, INK['orange'], INK['deep'], 12, seed))
         subj = fringe(duotone(a, INK['deep'], INK['lavender'], contrast=1.4), 8)
+        return mix(bg, subj, m)
+    if style == 'blk':          # this ad's MG palette (2026-12): black field, lime starburst, orange dots, b/w subject
+        bg = np.full_like(a, INK['black'])
+        bg = over(bg, starburst(W, H, cx, cy, H * 0.22, H * 0.95, 18, INK['lime'], INK['black'], 14, seed))
+        bg = mix(bg, np.full_like(a, INK['orange']), dots_alpha(np.full((H, W), 0.22, np.float32), 18, 30) * 0.8)
+        subj = fringe(duotone(a, INK['black'], INK['white'], contrast=1.5), 8)
         return mix(bg, subj, m)
     raise ValueError(style)
 
