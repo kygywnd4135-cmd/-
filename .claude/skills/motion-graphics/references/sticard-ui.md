@@ -42,5 +42,6 @@ Section titles on the canvas (display type, usable as MG chapter cards): **"Toda
 - The intro/outro of the ad are purple comic (#16042a/#7b5cff/#f08a30); the app is white-grid + neon green. Bridge them with the dot matrix and hard print-style cuts, not soft fades.
 - Show the UI as the device pair (small screen over big screen) or crop to one card. Don't redraw the UI: use the Figma exports 1:1, the way the app code does.
 - Slot (edit C, under 1 minute): 35.49 s = 852 frames at 24 fps, 13.17 → 48.67 s of the film, 17 bars of BGM3 (115 BPM, bar 2.087 s).
-  - Full energy 13.17–27.8 s; quiet breakdown ≈27.8–36 s (good for the story/cheer steps); build ≈36–40.2 s; re-drop ≈40.2 s (sticker reveal / mood board).
+  - Measured on the final mix (bar starts, film time): full energy 13.17–29.86 s (8 bars); quiet breakdown 29.86–40.30 s (5 bars, ≈ -27 dB vs -16.8 dB); build 40.30–42.38 s; re-drop 42.38–48.67 s (3 bars) into the outro.
+  - Product render (7–10 s) fits the breakdown: 4 bars = 8.35 s = 200 frames, 29.86–38.21 s, then 38.21–42.38 bridges back to the UI and the re-drop lands on the sticker / mood board.
 - Step 1 (handwriting) has no UI screen in this section. Ask the user for it or use the intro's handwriting footage.
