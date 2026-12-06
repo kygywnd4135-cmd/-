@@ -7,6 +7,7 @@
 **Secondary (only for UI/product-demo moments):**
 - **R1** "zelios" AI-site-builder promo (20.7 s)
 - **R2** "Snowfire AI" SaaS promo (30.3 s)
+- **R5** data-UI cut reel (13.4 s, square, 2026-12-06): the user's pick for how UI/data beats should move ("이런 연출스킬도 학습해두렴")
 
 Times are seconds into each recording. Read this when you need a concrete move to copy,
 or to check how long something should take.
@@ -19,6 +20,7 @@ or to check how long something should take.
 4. Shared grammar of R1/R2
 5. Transition vocabulary with durations
 6. Typography & colour
+7. R5 data-UI cut reel
 
 ---
 
@@ -195,3 +197,36 @@ are what make the hits read.
 - One **script** moment written on (R1 "Daily") — for this project that is the user's handwriting.
 - Light scenes: off-white base + cyan / lilac / peach blobs. Dark scenes: near-black purple + violet / orange glow.
 - Gradient words: pink → orange, violet → orange, lilac → peach.
+
+---
+
+## 7. R5 — data-UI cut reel (13.4 s, 30 fps, 1114×1134)
+
+**What it is:** 16 shots, one hard cut every **0.83 s** (cuts at 0.13, 0.93, 1.77, 2.63, 3.43, 4.27, 5.13, 5.97, 6.80, 7.60, 8.43, 9.30, 10.10, 10.97, 11.80, 12.60). The cuts land on the beat, and the screen is never still between them. In our music (115 BPM) that is one cut every 2 beats = 1.04 s, or every beat for a faster passage.
+
+**Shot recipe.** Every shot is a flat colour field plus 1–3 floating UI cards (or a cut-out photo) in the middle third:
+- **Background colour changes on every cut.** The palette is small: lavender #a99bc9, acid yellow #f0f56a, light grey #d8d8d8, black. No gradients and no texture. The colour swap does the transition work, so there are no wipes and no fades.
+- **Cards:** black cards with white/green text, yellow cards with black text, white cards. Big bold numerals (grotesk), tiny labels, small coloured pills (+434% CVR, +45%). Soft drop shadow only, so they feel physical.
+- **Something always counts or draws:**
+  - numbers tick up the whole shot (131.7K → 132.8K, 761 → 804, 27.5K → 38.4K, ring 40% → 82%)
+  - a line chart's scrubber dot slides along the curve
+  - bars rise
+  - a progress ring fills
+  It is continuous linear-ish motion, not a one-shot ease that stops. Every frame differs.
+- **Slow drift:** the camera creeps (a small push or a tiny rotation) through the shot, and cards parallax slightly against each other. Nothing ever comes to a dead hold.
+- **Layered depth:** cards overlap and stack in z, a 3D product (a sneaker) slowly turns inside a card, and cut-out people sit on top of or behind cards.
+- **Cursor and taps:** a small cursor clicks a button (the "AirForce 1 +" pill); avatars stack and a counter goes +394 → +400.
+
+**Sticker moment (5.97–7.6 s) — use this for our sticker rush:** a cut-out photo of a person with ~10 🔥 emoji stickers scattered around him and a yellow pill label "Low Kicks 🔥". The stickers **boil**: each one jitters position, rotation and scale a little on every 2nd frame (stop-motion "on twos"). The pill bobs. The photo itself holds. That boil reads as hand-made and alive without big moves.
+
+**Why it works:**
+1. **Cut on the beat, move between beats.** The cut is the hit; the count-up and drift fill the gap.
+2. **One idea per shot.** Each shot shows one metric or one feature, never a whole dashboard.
+3. **Colour field = scene ID.** You know a new scene started because the whole field changed colour, so the UI itself can stay small and simple.
+4. **Data never sits still.** If a number is on screen, it is counting.
+
+**How to use it in this ad (black base, lime/orange/pink accents):**
+- **UI beats** (keyword analysis, questions, loader): a cut per 1–2 beats. Swap the field between black, lime #c6ff1a and white, cards sit in the centre third, and numbers/bars/rings always run (12회 count, 40% loader, chart bars).
+- **Sticker rush (bars 15–17):** stickers slap on per 8th note, then boil on twos (±3 px, ±2°, ±2% scale, seeded per sticker so frames are deterministic). Label pills bob.
+- **Keep the Spider-Verse print hops for chapter titles only.** R5 has none; R5 is the UI grammar, R4 is the title grammar.
+- Implementation: `boil(t, seed)` = noise sampled at `floor(t*12)` (on twos at 24 fps). Count-ups use `MG.count` with a linear or outQuad ease over the **whole** shot, not the first half.
