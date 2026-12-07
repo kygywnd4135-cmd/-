@@ -1,9 +1,16 @@
 ---
 name: motion-graphics
-description: Make motion graphics (모션그래픽 / 모그 / MG) in the user's chosen style — the Spider-Verse "multiverse" print look (a calm logo or title that keeps getting hijacked for 1–3 frames by other universes — comic starburst, punk zine collage, risograph, ink, acid, spider-punk rings — plus halftone dots, misregistered colour plates, extreme type crops, a push-in through the halftone into a white bloom, and Spider-Verse title glitches). It also covers a secondary soft glass-UI promo look for product-demo moments. Frames are rendered at 24 fps from Python/numpy (verse.py, glitch.py) and HTML/CSS + Playwright (mg.js) and synced to the music's beat grid. Use this whenever the user asks for 모션그래픽, MG, 모그, a logo reveal or logo animation, title or text animation, kinetic typography, 글리치, 할프톤, "스파이더버스 느낌", transitions "like the references", or the MG section of the ad, even if they don't name the skill. Also covers when to bring in Dreamina-generated plates.
+description: Make motion graphics (모션그래픽 / 모그 / MG) in the user's chosen style — MAIN look since 2026-12-07 is a light, clean lifestyle/UI promo (white page, UI card built element by element, usage scenes with UI tags, mosaic burst, grey→black two-line copy; see references/r8-light-lifestyle.md). The older look, now an accent, is the Spider-Verse "multiverse" print look (a calm logo or title that keeps getting hijacked for 1–3 frames by other universes — comic starburst, punk zine collage, risograph, ink, acid, spider-punk rings — plus halftone dots, misregistered colour plates, extreme type crops, a push-in through the halftone into a white bloom, and Spider-Verse title glitches). It also covers a secondary soft glass-UI promo look for product-demo moments. Frames are rendered at 24 fps from Python/numpy (verse.py, glitch.py) and HTML/CSS + Playwright (mg.js) and synced to the music's beat grid. Use this whenever the user asks for 모션그래픽, MG, 모그, a logo reveal or logo animation, title or text animation, kinetic typography, 글리치, 할프톤, "스파이더버스 느낌", transitions "like the references", or the MG section of the ad, even if they don't name the skill. Also covers when to bring in Dreamina-generated plates.
 ---
 
-# Motion graphics: the Spider-Verse multiverse look
+# Motion graphics
+
+> **2026-12-07 — direction changed.** The MAIN look is now **R8, the light lifestyle "tag" promo**: a white page, a UI card built element by element, live-action/usage scenes with clean UI tags, a mosaic burst on the drop, and short two-line copy that reveals grey → black. Read `references/r8-light-lifestyle.md` first.
+> - The user wants "UI와 제품을 최대한 핵심만, 과도한 연출 없이 깔끔하게" and asked to remove almost all Spider-Verse effects. The multiverse look below is now an occasional accent at most.
+> - `references/reference-inventory.md` lists every reference the user sent, with contact sheets in `references/sheets/`.
+> - `references/user-motion-specs.md` has the user's own motion specs (springs, through-line object, element-by-element UI, banned list).
+
+## Earlier main look (accent only now): the Spider-Verse multiverse
 
 The user picked the direction outright: **"이런 그래픽적인 느낌을 원해 — 얘랑 스파이더맨 로고 같은 그래픽 중심으로."** That points at two references:
 - **R4:** the Across-the-Spider-Verse studio-logo intro.
