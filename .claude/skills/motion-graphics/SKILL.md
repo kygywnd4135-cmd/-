@@ -8,6 +8,7 @@ description: Make motion graphics (모션그래픽 / 모그 / MG) in the user's 
 > **2026-12-07 — direction changed.** The MAIN look is now **R8, the light lifestyle "tag" promo**: a white page, a UI card built element by element, live-action/usage scenes with clean UI tags, a mosaic burst on the drop, and short two-line copy that reveals grey → black. Read `references/r8-light-lifestyle.md` first.
 > - The user wants "UI와 제품을 최대한 핵심만, 과도한 연출 없이 깔끔하게" and asked to remove almost all Spider-Verse effects. The multiverse look below is now an occasional accent at most.
 > - `references/reference-inventory.md` lists every reference the user sent, with contact sheets in `references/sheets/`.
+> - `references/anime-style-bible.md` holds the 2D character style (KREAM-style flat cel, violet monochrome + crimson red) and the original prompts for the character, product, rabbit and background sheets, plus the Seedance MOTION block. The sheet images are in `references/sheets/characters/`. Use it for any character or usage scene.
 > - `references/user-motion-specs.md` has the user's own motion specs (springs, through-line object, element-by-element UI, banned list).
 
 ## Earlier main look (accent only now): the Spider-Verse multiverse
