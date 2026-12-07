@@ -278,3 +278,140 @@ Keep: long egg face with low tiny mouth, small wide-set dot eyes without highlig
 thin dark-violet lines, hard two-tone cel shading, violet monochrome + crimson red only,
 fine film grain.
 ```
+
+---
+
+## STEP 2 최종 (복붙용, 2026-12-07)
+
+STEP 1 결과 확정: ④ ⑥ 그대로 사용. ⑤는 콩눈(눈 윤곽 없이 렌즈 안에 점만) 문제 → 선글라스를 콧등 끝으로 내리고 렌즈 위로 1번 흑발 캐릭터와 같은 아몬드 반감은 눈을 그리게 턴어라운드에서 수정.
+최종 프롬프트 본문은 대화에서 보낸 3개와 동일 (아래).
+
+### ④ 후드 비니남 턴어라운드
+첨부: 1 = character_04 전신, 2·3·4 = 원작 스타일
+```
+Character turnaround sheet of the character in the FIRST attached image.
+Landscape image (3:2). Plain flat background #cdc5db. No text, no labels, no grid lines.
+
+HOW TO USE THE ATTACHED IMAGES:
+- Image 1 = THE CHARACTER. Copy his design EXACTLY: face, eyes, proportions, hair, outfit,
+  accessories, colors and line style. Do not redesign or improve anything.
+- Images 2, 3, 4 = STYLE reference only (line, shading, palette, grain).
+  Do not copy those characters.
+
+LAYOUT: 4 full-body views side by side, same scale, same height, feet on one shared
+ground line, evenly spaced, nothing cropped:
+front view, three-quarter front view, side profile, back view.
+Relaxed slouchy standing pose, both hands in the hoodie pocket.
+In each view he looks straight ahead in the direction his head faces.
+
+DESIGN LOCK (must stay identical in every view):
+- Long egg-shaped face, flat white skin, half-lidded eyes exactly as in image 1,
+  messy dark bangs falling over the eyes, small silver hoop earring.
+- Light grey ribbed knit beanie with a black hand-scrawled band, worn under the hood.
+- Oversized near-black aubergine hoodie with the hood pulled up over the beanie,
+  drawstrings, kangaroo pocket. Front: rows of illegible crimson red scribble writing.
+  Back: plain, no print. Back view: the hood covers the back of the head.
+- Very wide baggy off-white pants pooling at the ankles, big fuzzy black spray-paint
+  strokes and one spray-painted star on the front leg.
+- Chunky lavender-grey sneakers with thick lug soles.
+- About 7.5 heads tall, lean, baggy oversized silhouette.
+
+STYLE: thin crisp uniform dark-violet line art, two-tone hard cel shading with flat shadow
+shapes, no gradients, violet monochrome palette with crimson red as the only accent,
+fine film grain.
+
+DO NOT: change the face or eyes, change proportions between views, thick outlines,
+gradients, 3D, readable text, extra accessories.
+```
+
+### ⑤ 셀카 흑발녀 턴어라운드 (눈 수정 포함)
+첨부: 1 = character_05 전신, 2·3·4 = 원작 스타일, 5 = character_01 흑발 전신 (눈 기준)
+```
+Character turnaround sheet of the character in the FIRST attached image.
+Landscape image (3:2). Plain flat background #cdc5db. No text, no labels, no grid lines.
+
+HOW TO USE THE ATTACHED IMAGES:
+- Image 1 = THE CHARACTER. Copy her design EXACTLY: proportions, hair, outfit,
+  accessories, colors and line style — with ONE change to the face (see EYE FIX).
+- Images 2, 3, 4 = STYLE reference only (line, shading, palette, grain).
+  Do not copy those characters.
+- Image 5 = EYE reference ONLY: copy its eye construction. Do NOT copy its hair, bangs,
+  hair clips, cheek star or outfit.
+
+EYE FIX (most important):
+- The red-lens oval sunglasses sit LOW on the tip of the nose, so the lenses are below
+  the eyes and the eyes are fully visible ABOVE the frames.
+- Eyes drawn exactly like image 5: small wide-set upward-slanted almond eyes, half-lidded,
+  eyelid = one thin dark-violet line, iris = small solid black dot touching the upper lid,
+  NO catchlight, 2-3 short eyelash ticks at the outer corners.
+- NOT plain dots without an eye outline, NOT round bean eyes, NOT big anime eyes.
+
+LAYOUT: 4 full-body views side by side, same scale, same height, feet on one shared
+ground line, evenly spaced, nothing cropped:
+front view, three-quarter front view, side profile, back view.
+Relaxed neutral standing pose, arms down, phone held loosely in one hand.
+In each view she looks straight ahead in the direction her head faces.
+
+DESIGN LOCK (must stay identical in every view):
+- Long egg-shaped face, flat white skin, almost no nose, tiny low pouty mouth,
+  red-lens oval sunglasses on the nose tip, eyes visible above them.
+- Waist-length straight near-black hair with thin wispy see-through bangs, no hair clips.
+  Back view: the hair is one long flat sheet covering the back.
+- Glossy near-black cropped puffer jacket, open, a little bare midriff, dark cropped top.
+- Long fringed plaid scarf in lavender grey, white and aubergine checks.
+- Black ribbed fingerless arm warmers.
+- Wide dark aubergine velvet drawstring pants.
+- Small black boxy shoulder bag on a thick silver chain strap.
+- Black smartphone with a small white round grip.
+- Black chunky boots with thick lug soles.
+- About 7 to 7.5 heads tall, slim.
+
+STYLE: thin crisp uniform dark-violet line art, two-tone hard cel shading with flat shadow
+shapes, no gradients, violet monochrome palette with crimson red as the only accent,
+fine film grain.
+
+DO NOT: dot eyes without an eye outline, eye highlights, sunglasses covering the eyes,
+change proportions between views, thick outlines, gradients, 3D, text, extra accessories.
+```
+
+### ⑥ 브레이드 안경녀 턴어라운드
+첨부: 1 = character_06 전신, 2·3·4 = 원작 스타일
+```
+Character turnaround sheet of the character in the FIRST attached image.
+Landscape image (3:2). Plain flat background #cdc5db. No text, no labels, no grid lines.
+
+HOW TO USE THE ATTACHED IMAGES:
+- Image 1 = THE CHARACTER. Copy her design EXACTLY: face, lips, eyebrows, glasses,
+  proportions, hair, outfit, accessories, colors and line style.
+  Do not redesign, simplify or improve anything.
+- Images 2, 3, 4 = STYLE reference only (line, shading, palette, grain).
+  Do not copy those characters.
+
+LAYOUT: 4 full-body views side by side, same scale, same height, feet on one shared
+ground line, evenly spaced, nothing cropped:
+front view, three-quarter front view, side profile, back view.
+Relaxed neutral standing pose, arms down, long fingers relaxed.
+In each view she looks straight ahead in the direction her head faces.
+
+DESIGN LOCK (must stay identical in every view):
+- Face exactly as in image 1, natural dark brown skin (flat, one hard-edged shadow),
+  small narrow rectangular black glasses.
+- Long thick near-black braids with two high braided loops on top of the head.
+  Back view: the braids hang down the back in a neat column, both loops visible on top.
+- Oversized near-black aubergine blazer with strong square shoulders and flap pockets.
+- White shirt with pointed collar, narrow black tie, big white French cuffs with
+  silver cufflinks sticking out of the sleeves.
+- Pleated tartan mini skirt exactly as in image 1 (crimson red and aubergine checks),
+  silver chain belt.
+- White knee socks.
+- Glossy black platform Mary Jane shoes with very thick heels and buckle straps.
+- Long pointed near-black nails, chunky silver rings.
+- About 7.5 heads tall, slim, very long legs.
+
+STYLE: thin crisp uniform dark-violet line art, two-tone hard cel shading with flat shadow
+shapes, no gradients, violet monochrome palette with crimson red as the accent,
+skin stays natural dark brown, fine film grain.
+
+DO NOT: change the face, change the skirt colors, gold jewelry, change proportions between
+views, thick outlines, gradients, 3D, text, extra accessories.
+```
