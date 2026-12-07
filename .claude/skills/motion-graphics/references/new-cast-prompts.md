@@ -1,0 +1,280 @@
+# 새 캐릭터 3명 시트 프롬프트 (2026-12-07)
+
+기존 3명(흑발 / 빨간 캡 / 금발)과 같은 세계관. 방식은 예전과 똑같이 **전신 1장 → 턴어라운드 → 표정·손** 3단계.
+사진은 패션·무드만 가져오고, 실제 인물 얼굴은 닮게 하지 않는다.
+
+## 첨부 순서 (STEP 1)
+| 번호 | 내용 |
+|---|---|
+| 1, 2, 3 | 원작 KREAM 스타일 이미지 (예전과 같은 3장) |
+| 4 | 우리 기존 캐릭터 전신 1장 (같은 세계관 기준) — 캐릭터마다 다름, 아래 표 |
+| 5 | 새 사진 |
+
+| 새 캐릭터 | 4번에 넣을 기존 캐릭터 | 이유 |
+|---|---|---|
+| ④ 후드 비니남 | character_02_red-cap | 남자 체형 기준 |
+| ⑤ 셀카 흑발녀 | character_03_blonde | 흑발 캐릭터를 넣으면 머리를 복제함 |
+| ⑥ 브레이드 안경녀 | character_01_black-hair | 여자 체형 기준, 브레이드 복제 방지 |
+
+---
+
+## ④ 후드 비니남 — STEP 1 전신
+
+```
+FULL-BODY character design of a NEW original male character, head to toe.
+Vertical portrait image (2:3).
+
+HOW TO USE THE ATTACHED IMAGES:
+- Images 1, 2, 3 = STYLE reference ONLY (drawing style, face construction, line, shading,
+  palette, texture). Do NOT copy those characters.
+- Image 4 = SAME-UNIVERSE reference: match its rendering, line weight, proportions and
+  palette exactly. Do NOT copy its face, hair or outfit.
+- Image 5 (photo) = CONCEPT reference ONLY: take the outfit, hood-over-beanie look and mood.
+  Do NOT copy the photo's realism and do NOT make the face resemble the real person.
+
+FRAMING: long shot, entire body from the top of the hood to the soles of the shoes,
+both feet on the ground, empty margin above and below, character about 85% of image height.
+
+POSE: standing, slight slouch, weight on one leg, one hand raised with the knuckles
+resting against his lips, the other hand in the hoodie pocket. Looking straight into the
+camera, irises as small solid black dots centered in the eyes.
+
+BODY: young adult man, about 7.5 heads tall, lean, narrow shoulders, long limbs,
+everything oversized and baggy.
+
+FACE:
+- Long vertically elongated egg-shaped face, narrow softly rounded chin, width:height 1 : 1.4.
+- Flat pure white skin, no shading, no blush.
+- Small wide-set half-lidded almond eyes, thin single eyelid line, small solid black dot
+  irises with NO catchlight. Almost no nose. Tiny low deadpan mouth.
+- Shaggy wolf-cut bangs falling over the eyebrows and partly over one eye, drawn as one big
+  flat near-black violet shape with a few thin strand lines.
+- One small silver hoop earring.
+
+OUTFIT:
+- White ribbed knit beanie pulled low, with a band of illegible black hand-scrawled marks
+  across the front (NOT real letters).
+- Oversized near-black aubergine hoodie, hood pulled up OVER the beanie.
+  The chest is covered in many rows of messy hand-scrawled crimson red writing,
+  drawn as illegible scribble lines (NOT real letters, no readable words).
+- Very wide baggy off-white pants pooling at the ankles, covered in big loose black
+  spray-paint graffiti strokes with soft fuzzy edges (abstract swooshes and a star shape).
+- Chunky lavender-grey sneakers.
+
+LINE & COLOR: thin uniform dark-violet line art, some lines open-ended, two-tone hard cel
+shading on clothes and hair only, flat shapes, no gradients. Strict palette: near-black
+aubergine, dusty violet, lavender grey, white, crimson red as the ONLY saturated color.
+Fine film grain. Plain flat background #cdc5db.
+
+DO NOT: big anime eyes, eye highlights, pretty boy face, blush, soft gradient shading,
+painterly rendering, 3D, thick outlines, glossy hair, readable text, blue or teal,
+realistic face, chibi proportions.
+```
+
+## ⑤ 셀카 흑발녀 — STEP 1 전신
+
+```
+FULL-BODY character design of a NEW original female character, head to toe.
+Vertical portrait image (2:3).
+
+HOW TO USE THE ATTACHED IMAGES:
+- Images 1, 2, 3 = STYLE reference ONLY (drawing style, face construction, line, shading,
+  palette, texture). Do NOT copy those characters.
+- Image 4 = SAME-UNIVERSE reference: match its rendering, line weight and palette exactly.
+  Do NOT copy its face, round proportions, hair or outfit.
+- Image 5 (photo) = CONCEPT reference ONLY: take the outfit, sunglasses, selfie pose and mood.
+  Do NOT copy the photo's realism and do NOT make the face resemble the real person.
+
+FRAMING: long shot, entire body from the top of the hair to the soles of the shoes,
+both feet on the ground, empty margin above and below, character about 85% of image height.
+
+POSE: standing three-quarter, one arm stretched up and out holding a smartphone for a selfie
+(phone back facing the viewer, a small white round grip on it), the other hand at her chest
+holding the scarf. Chin slightly raised, cool and unbothered.
+
+BODY: adult woman, about 7 to 7.5 heads tall, slim, narrow shoulders, long thin neck.
+
+FACE:
+- Long vertically elongated egg-shaped face, narrow softly rounded chin, width:height 1 : 1.4.
+- Flat pure white skin, no shading, no blush.
+- Small oval sunglasses with thin dark frames and flat crimson red tinted lenses,
+  sitting low on the nose; small dot eyes faintly visible through the lenses.
+- Almost no nose, tiny low deadpan mouth.
+
+HAIR: very long straight near-black violet hair down to the waist, thin wispy see-through
+bangs (NOT heavy blunt hime bangs, NO side locks, NO hair clips), drawn as one big flat
+shape with a few thin strand lines, a few loose strands lifting in the wind.
+
+OUTFIT:
+- Glossy near-black cropped puffer jacket with big rounded quilted panels, open,
+  shine drawn as a few hard-edged lavender shapes (no gradients).
+- Cropped dark top showing a little bare midriff.
+- Long fringed plaid scarf in lavender grey, white and aubergine checks, wrapped loosely.
+- Black fingerless knit arm warmers.
+- Wide dark aubergine velvet drawstring pants with soft folds.
+- Small black boxy shoulder bag on a thick silver chain strap.
+- Black chunky shoes.
+
+LINE & COLOR: thin uniform dark-violet line art, some lines open-ended, two-tone hard cel
+shading on clothes and hair only, flat shapes, no gradients. Strict palette: near-black
+aubergine, dusty violet, lavender grey, white, crimson red as the ONLY saturated color.
+Fine film grain. Plain flat background #cdc5db.
+
+DO NOT: big anime eyes, eye highlights, cute moe face, blush, soft gradient shading,
+painterly rendering, 3D, thick outlines, glossy hair highlights, orange or brown colors,
+blue or teal, realistic face, chibi proportions.
+```
+
+## ⑥ 브레이드 안경녀 — STEP 1 전신
+
+```
+FULL-BODY character design of a NEW original female character, head to toe.
+Vertical portrait image (2:3).
+
+HOW TO USE THE ATTACHED IMAGES:
+- Images 1, 2, 3 = STYLE reference ONLY (drawing style, face construction, line, shading,
+  palette, texture). Do NOT copy those characters.
+- Image 4 = SAME-UNIVERSE reference: match its rendering, line weight, proportions and
+  palette exactly. Do NOT copy its face, hair or outfit.
+- Image 5 (photo) = CONCEPT reference ONLY: take the hairstyle, outfit, glasses and mood.
+  Do NOT copy the photo's realism and do NOT make the face resemble the real person.
+
+FRAMING: long shot, entire body from the top of the hair loops to the soles of the shoes,
+both feet on the ground, empty margin above and below, character about 85% of image height.
+
+POSE: standing, hip pushed to one side, one hand resting under her chin, the other arm
+hanging loose with long fingers spread. Looking straight into the camera, cool and sharp.
+
+BODY: adult woman, about 7.5 heads tall, slim, long legs, long thin neck.
+
+SKIN: natural dark brown skin, flat fill with one deeper brown hard-edged shadow shape,
+no gradients. Skin stays natural dark brown everywhere.
+
+FACE:
+- Long vertically elongated egg-shaped face, narrow softly rounded chin, width:height 1 : 1.4.
+- Small narrow rectangular black glasses. Behind them: small wide-set half-lidded almond eyes,
+  small solid black dot irises with NO catchlight.
+- Almost no nose, small low mouth with a slightly fuller lower lip, deadpan.
+
+HAIR: long thick near-black braids. Two high braided loops on top of the head like small
+handles, the rest hanging down past the shoulders. Drawn as flat solid shapes with simple
+repeating zigzag lines for the braid pattern, no shine.
+
+OUTFIT:
+- Oversized near-black aubergine blazer with strong square shoulders.
+- White shirt with a pointed collar and big white French cuffs sticking out of the sleeves,
+  narrow dark tie.
+- Short pleated tartan mini skirt in crimson red and aubergine checks, thin silver chain belt.
+- Sheer white knee socks (drawn as flat white with a few thin lines).
+- Glossy black platform Mary Jane shoes with very thick heels and buckle straps.
+- Long pointed near-black stiletto nails, several chunky silver rings.
+
+LINE & COLOR: thin uniform dark-violet line art, some lines open-ended, two-tone hard cel
+shading on clothes and hair only, flat shapes, no gradients. Strict palette: near-black
+aubergine, dusty violet, lavender grey, white, crimson red as the ONLY saturated color,
+plus natural dark brown skin. Fine film grain. Plain flat background #cdc5db.
+
+DO NOT: big anime eyes, eye highlights, gold jewelry, blush, soft gradient shading,
+painterly rendering, 3D, thick outlines, glossy hair highlights, blue or teal,
+realistic face, chibi proportions.
+```
+
+---
+
+## STEP 2 턴어라운드 (공통 틀)
+
+첨부: **STEP 1 결과물(1번) + 원작 스타일 1~3번(2~4번)**. `DESIGN LOCK` 부분만 캐릭터별로 바꿔 넣는다.
+
+```
+Character turnaround sheet of the character in the FIRST attached image.
+Landscape image (3:2). Plain flat background #cdc5db. No text, no labels, no grid lines.
+
+HOW TO USE THE ATTACHED IMAGES:
+- Image 1 = THE CHARACTER. Copy the design EXACTLY: face, proportions, hair, outfit,
+  accessories, colors and line style. Do not redesign anything.
+- Images 2, 3, 4 = STYLE reference only (line, shading, palette, grain).
+  Do not copy those characters.
+
+LAYOUT: 4 full-body views side by side, same scale, same height, feet on one shared
+ground line, evenly spaced, nothing cropped:
+front view, three-quarter front view, side profile, back view.
+Relaxed neutral standing pose. In each view the character looks straight ahead
+in the direction the head faces.
+
+DESIGN LOCK (must stay identical in every view):
+[아래 캐릭터별 블록 붙여넣기]
+
+STYLE: thin crisp uniform dark-violet line art, two-tone hard cel shading with flat shadow
+shapes, no gradients, violet monochrome palette with crimson red as the only accent,
+fine film grain.
+
+DO NOT: change the face, change proportions between views, big eyes, thick outlines,
+gradients, 3D, readable text, extra accessories.
+```
+
+### ④ DESIGN LOCK
+```
+- Long egg face, flat white skin, small half-lidded dot eyes, shaggy wolf-cut bangs over one eye,
+  small silver hoop earring.
+- White ribbed beanie with an illegible black scrawl band, near-black hoodie with the hood
+  pulled up over the beanie. Back view: hood covers the back of the head, beanie edge visible.
+- Hoodie front covered in rows of illegible crimson red scribble writing; the back is plain.
+- Very wide off-white pants with big fuzzy black spray-paint strokes, pooling at the ankles.
+- Chunky lavender-grey sneakers. About 7.5 heads tall, lean, baggy silhouette.
+```
+
+### ⑤ DESIGN LOCK
+```
+- Long egg face, flat white skin, small oval sunglasses with crimson red tinted lenses.
+- Waist-length straight near-black hair with thin wispy see-through bangs, no clips.
+  Back view: the hair is one long flat sheet covering the back.
+- Glossy near-black cropped puffer jacket, a little bare midriff, fringed lavender/white/aubergine
+  plaid scarf, black fingerless arm warmers.
+- Wide dark aubergine velvet drawstring pants, small black boxy bag on a thick silver chain.
+- Smartphone with a small white round grip in one hand. About 7 to 7.5 heads tall, slim.
+```
+
+### ⑥ DESIGN LOCK
+```
+- Long egg face, natural dark brown skin (flat, one hard shadow), small rectangular black glasses,
+  small dot eyes.
+- Long thick near-black braids with two high braided loops on top of the head.
+  Back view: braids hang down the back in a neat column.
+- Oversized near-black blazer, white shirt with pointed collar, big white French cuffs, narrow tie.
+- Crimson/aubergine tartan pleated mini skirt, thin silver chain belt, sheer white knee socks.
+- Glossy black platform Mary Janes, long pointed near-black nails, chunky silver rings.
+- About 7.5 heads tall, slim, long legs.
+```
+
+---
+
+## STEP 3 표정·손 (공통 틀, 선택)
+
+사용 씬(걷기 2컷)에는 STEP 1~2만 있으면 충분하다. 클로즈업이 필요할 때만 뽑는다.
+
+```
+Character model sheet of the character in the FIRST attached image.
+Landscape image (3:2). Plain flat background #cdc5db. No text, no labels.
+
+HOW TO USE THE ATTACHED IMAGES:
+- Image 1 = THE CHARACTER. Keep the face and design EXACTLY the same.
+- Images 2, 3, 4 = STYLE reference only.
+
+TOP ROW — 5 head-and-shoulder shots, same size, same face construction:
+1. deadpan, looking straight into the camera
+2. bored side glance
+3. small smug half-smile
+4. annoyed, tiny frown, one cheek hatch-line mark
+5. surprised: small grey half-moon open mouth, one sweat drop
+Emotions shown with small manga symbols, NOT with big facial deformation.
+Eyes always stay small without catchlights.
+
+BOTTOM ROW — 3 close-ups:
+- one hand holding a long narrow tablet (dark top panel, violet knurled dial, off-white screen)
+- one hand holding a square-section stylus pen with a wedge tip, writing
+- one signature detail: [④ beanie and hoop earring / ⑤ red-lens sunglasses / ⑥ glasses and braid loops]
+
+Keep: long egg face with low tiny mouth, small wide-set dot eyes without highlights,
+thin dark-violet lines, hard two-tone cel shading, violet monochrome + crimson red only,
+fine film grain.
+```
