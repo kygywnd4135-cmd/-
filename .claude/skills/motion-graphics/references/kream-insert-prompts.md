@@ -315,3 +315,40 @@ DO NOT: anything on the green background, bed, pillows, book, glasses, phone, te
 the sticker's own "CRUSH", other characters, changing her face, extra fingers, a second
 sticker, glow, soft airbrush shading, photo-realism, 3D.
 ```
+
+### TH2 수정 (1차 결과가 사실적·따뜻한 톤으로 나옴)
+원인: SHARED SETUP 의 따뜻한 크림색 빛(#f3e6d2)과 halftone/film grain 지시가 피부를 복숭아색으로, 음영을 페인터리하게 만들었다. 그림체 기준은 영상 프레임 색 (윙크 컷에서 추출): 피부 #efdfee, 머리 #2f1d3a, 볼 별 #a07eb3, 블러시 #f0c6e2, 옷 그림자 #78647f.
+표정은 스티커 컷이 아니라 **윙크 컷** (`thumbgen2/ref_expression_wink.png`): 오른눈(화면 왼쪽) 감고, 왼눈 반쯤 감아 카메라 응시, 입 다문 채 길게 웃는 선, 양볼 해칭 블러시, 왼볼(화면 오른쪽) 라벤더 별.
+
+TH2-C 편집 프롬프트 — 첨부: ① 1차 결과 ② ref_expression_wink ③ CRUSH 스티커 컷
+```
+Redraw image 1 in EXACTLY the rendering style of images 2 and 3. Images 2 and 3 are frames
+from the same 2D TV animation; the result must look like another frame of that animation.
+Keep image 1's composition, pose, crop, hand positions, the CRUSH sticker and the green
+background.
+CHANGE THE RENDERING:
+- Flat cel animation, not an illustration, not painterly, not realistic.
+- Very thin, uniform dark-violet outlines everywhere.
+- Every surface has exactly two flat colors: one base and one hard-edged shadow shape.
+  No soft shading, no gradients, no texture, no paper grain, no halftone on skin or clothes.
+- Skin: flat cool lavender-white #efdfee, shadow a flat pale violet. No peach, cream,
+  orange or warm tint anywhere.
+- Hair: flat deep aubergine #2f1d3a with a few thin, sharp white highlight streaks, like
+  image 2. No brown, no warm highlights.
+- Remove the band of light across her face and hair. No lighting effects at all.
+- Clothes: flat lavender with flat grey-violet #78647f shadows; white ribbon ties drawn
+  as clean outlined shapes like image 3.
+- Hands: as simple as image 3: thin outline, flat skin, red nails as flat red shapes,
+  rings as thin lines.
+CHANGE THE FACE to the series design and the expression of image 2: tiny line nose, simple
+eye shapes; she winks: her right eye (screen left) is closed as a curved line with lashes,
+her left eye (screen right) is half-lidded and glancing at the camera; a long, smug,
+closed-mouth smile drawn as one thin curved line; pink hatch-mark blush #f0c6e2 on both
+cheeks; a flat lavender star #a07eb3 on her left cheek (screen right), exactly like image 2.
+Background: one flat chroma-key green #00B140.
+DO NOT: realism, painterly or airbrush shading, warm or peach skin, texture, film grain,
+halftone, light band, detailed realistic hands, changing the pose, crop or sticker.
+```
+처음부터 다시 뽑을 때는 TH2-B·C 의 SHARED SETUP 에서 빛 줄을 바꾼다:
+`- Key light: window light from the LEFT, drawn ONLY as flat hard-edged two-tone shapes: a pale cool lavender-white (#f4eefa) lit area and dusky violet shadow. No warm colors, no glow, no soft falloff.`
+그리고 STYLE 줄에서 `halftone dots instead of gradients, film grain` 을 빼고 `flat cel animation colors exactly like the attached animation frames` 로 바꾼다.
