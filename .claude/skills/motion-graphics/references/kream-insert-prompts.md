@@ -229,3 +229,89 @@ DO NOT: any text, letters or logos, sneakers, phone, other characters, rabbit, g
 realistic rendering, smooth gradients, extra fingers, two pens, changing her face.
 ```
 펜 돌리는 손이 뭉개지면 손 문장만 바꿔서 다시 돌린다: `Her right hand is raised at chest height, the slim orange stylus from image 4 balanced across the backs of her fingers, mid-roll, with 2 thin curved white motion arcs.`
+
+## TH2 썸네일 v2: 침대에 엎드려 스티커 자랑 (캐릭터·배경 따로 → 합성)
+위 TH 는 결과가 별로라 폐기. 구도 레퍼런스는 사용자가 보낸 실사 썸네일(침대에 엎드려 턱 괴고 정면) — 글자·유튜브 UI 를 지운 정리본은 scratchpad `thumbgen2/ref_tokyo_composition.png` (실존 인물 사진이라 리포에는 안 넣음, 구도·빛만 참고).
+표정·의상은 아웃트로 "CRUSH" 스티커 컷(초록 배경, 라벤더 오프숄더 리본 상의 = 흑발 A 의상). 배경은 인트로 흑발 침실 (`thumbgen2/ref_bedroom_intro.png`, 영상 40f 왼쪽 패널).
+두 프롬프트에 같은 SHARED SETUP 블록이 들어간다: 카메라·빛·팔레트를 똑같이 적어야 합쳤을 때 한 장으로 보인다. 배경을 먼저 뽑고, 캐릭터 생성 때 배경 결과를 같이 첨부한다.
+
+### TH2-B 배경 (먼저)
+첨부: ① ref_tokyo_composition ② ref_bedroom_intro
+```
+Empty background plate for a 16:9 YouTube thumbnail, in the style of an edgy 2D animated
+music video, NOT a photo, NOT an illustration of a person. No characters, no text.
+Image 1 = camera and lighting reference only: copy its camera height, its depth, where the
+bed, pillows and wall sit in the frame, and its warm window light falling from the left.
+Ignore the person, the book and the faint blurred smudges where text was.
+Image 2 = THE ROOM: the same bedroom, same bed, same rumpled lavender-violet sheets, same dark
+headboard and nightstand, same line art, halftone shading and film grain.
+
+SHARED SETUP (identical for the character and the background):
+- Camera at mattress height, looking straight along the bed toward the headboard, normal
+  lens, horizon at 55% of the frame height from the top.
+- A person will lie on her stomach in the CENTER of the frame facing the camera, her head
+  at about 18-55% of the frame height and her forearms resting on the bed at the bottom edge.
+- Key light: late-afternoon window light from the LEFT, about 30 degrees above, drawn as a
+  hard-edged diagonal band of pale warm cream light (#f3e6d2) with bold window-frame
+  shadow bars; everything outside the band is in dusky violet shadow. Mid-key image,
+  not dark.
+- Palette: violet monochrome (aubergine, dusky violet, lavender grey, off-white) plus the
+  pale cream light. Crimson red only as tiny accents.
+
+THIS IMAGE: the bed fills the bottom third: rumpled sheets and a duvet in the foreground
+corners, pillows and the headboard in the midground, the wall behind. The CENTER of the bed
+in the foreground is clear and slightly dented, where the girl will be placed. The light
+band crosses the pillows on the left and climbs the wall in a sharp parallelogram with
+window-bar shadows. The upper 35% of the frame is calm wall with only the light shape on it
+(space for a big title). Background shapes slightly simplified, as if a little out of focus,
+but drawn with flat shapes and halftone, not blur or bokeh.
+
+STYLE: thin dark-violet line art, flat hard-edged shapes, two-tone cel shading, halftone dots
+instead of gradients, film grain, slight vignette.
+DO NOT: characters, hands, text, logos, book, glasses, phone, night, moon, rain, bokeh,
+smooth gradients, photo-realism, 3D, cluttered props.
+```
+
+### TH2-C 캐릭터 (크로마 그린, 배경 결과를 보고)
+첨부: ① ref_tokyo_composition ② CRUSH 스티커 컷 (표정·의상·스티커) ③ char01_black-hair_A_turnaround ④ char01_black-hair_B_expressions ⑤ TH2-B 배경 결과
+```
+Character layer for a 16:9 YouTube thumbnail, in the style of an edgy 2D animated music
+video, NOT a photo. The background must be ONE perfectly flat chroma-key green #00B140,
+with no shadows, no gradient, no floor, no bed and no props on it.
+Image 1 = pose and crop reference: copy her pose (lying on her stomach on a bed, facing the
+camera, chin propped on one hand), the camera height and the crop, not the person.
+Image 2 = THE GIRL: copy her face, her expression, her outfit and the CRUSH sticker exactly.
+Image 3 = her outfit and proportions. Image 4 = her face from the front.
+Image 5 = the background she will be placed on: match its light and colors exactly.
+
+SHARED SETUP (identical for the character and the background):
+- Camera at mattress height, looking straight along the bed toward the headboard, normal
+  lens, horizon at 55% of the frame height from the top.
+- A person lies on her stomach in the CENTER of the frame facing the camera, her head
+  at about 18-55% of the frame height and her forearms resting on the bed at the bottom edge.
+- Key light: late-afternoon window light from the LEFT, about 30 degrees above, drawn as a
+  hard-edged diagonal band of pale warm cream light (#f3e6d2) with bold window-frame
+  shadow bars; everything outside the band is in dusky violet shadow. Mid-key image,
+  not dark.
+- Palette: violet monochrome (aubergine, dusky violet, lavender grey, off-white) plus the
+  pale cream light. Crimson red only as tiny accents.
+
+THIS IMAGE: the black-haired girl from image 2 lies on her stomach facing the camera, upper
+body propped on her forearms, framed from the top of her head to her forearms, which rest
+flat along the bottom edge of the frame. Her right cheek leans on her right hand. With her
+left hand she holds the pink "CRUSH" heart sticker with the rabbit from image 2 up beside her
+face, turned toward the camera, showing it off. Expression from image 2: head slightly
+tilted, eyes half-lidded and glancing sideways at the camera, soft pink blush hatch marks on
+both cheeks, the star on her cheek, a small pleased, proud closed-mouth smile.
+Blunt bangs, very long straight black hair falling over her shoulders and spilling forward
+onto her forearms; white and red star hair pins; lavender off-shoulder top with white ribbon
+ties on the shoulders; red nails, rings. The window light from the left falls across the left
+side of her face, hair and the sticker in the same hard-edged cream band; her right side is in
+violet shadow; a thin cream rim light on the left edge of her hair.
+
+STYLE: thin dark-violet line art, flat hard-edged shapes, two-tone cel shading, halftone dots
+instead of gradients, film grain.
+DO NOT: anything on the green background, bed, pillows, book, glasses, phone, text other than
+the sticker's own "CRUSH", other characters, changing her face, extra fingers, a second
+sticker, glow, soft airbrush shading, photo-realism, 3D.
+```
