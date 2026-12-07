@@ -1118,3 +1118,124 @@ vintage cartoon look, 3D, fur texture, gradients, text.
 ---
 
 이번에도 이상하게 나오면 결과 보여줘. 어디가 틀어졌는지 바로 짚어줄게.
+---
+
+## 8. KREAM식 인서트: 흑발 + 토끼 + 제품 발견 (키프레임 7장)
+
+제품렌더 컷 뒤, MG 파트2 앞. **8박 = 100프레임 = 4.17초** (BGM3 115BPM, 마디가 안 밀리게).
+레퍼런스(`kream/ref.mp4`)의 컷 구성·앵글·명암을 그대로 따르고 **포인트 컬러만 빨강 → 네온그린 #39ff14**.
+KREAM 로고·글자는 절대 안 씀. 그래피티는 읽히지 않는 태그 모양만.
+
+### 컷 구성 (박자)
+| 박 | 컷 | 레퍼런스 | 만드는 법 |
+|---|---|---|---|
+| 0–1 | ① 엉덩이 높이 트래킹, 그래피티 벽 | 0–0.8s | 정지 1장 + 후반 패닝 |
+| 1–3 | ② 로우앵글 발 (부츠 + 토끼 발) | 0.8–2.5s | Seedance (KF2) |
+| 3–4 | ③ 정면 미디엄, 둘 다 선글라스 → 고개 돌림 | 3.9–4.6s 후드 컷 | Seedance (KF3a→3b) |
+| 4–5 | ④ 골목 구석 제품 | 4.6–6.2s 붐박스 | 정지 1장 + 푸시인·림라이트 |
+| 5–7 | ⑤ 얼굴 클로즈업, 선글라스 벗고 찡긋 | 2.5–3.9s 얼굴 | Seedance (KF5a→5b) |
+| 7–8 | ⑥ 줄무늬 휩 + 스타버스트 글리치 → MG2 | 6.2–7.5s | 후반 (kit) |
+
+### 공통 첨부
+① 레퍼런스 캡처 (해당 컷) ② 흑발 턴어라운드 ③ 토끼 시트 ④ (제품 컷만) 제품 사진 + 태블릿 시트
+두 번째 장부터는 **KF1 결과물도 같이** 첨부해서 톤을 맞춤.
+
+### 공통 꼬리말 (모든 프롬프트 끝에 붙임)
+```
+STYLE: frame from an edgy 2D animated music video, NOT an illustration. Thin dark-violet
+line art, flat hard-edged shapes, two-tone cel shading, halftone dots instead of gradients,
+film grain, slight color misregistration, vignette. Palette: near-black aubergine,
+desaturated purple-grey, lavender grey, white. The ONLY saturated accent color is neon
+green #39ff14, used sparingly as outlines and light accents. No red anywhere except the
+character's own red star pin, cheek star and nails.
+DO NOT: text, letters, logos, brand names, watermark, readable graffiti words, cute
+storybook look, soft pastel, smooth gradients, bokeh, 3D, realistic, extra characters.
+
+### KF1. 엉덩이 높이 트래킹 (정지 1장, 후반에서 패닝)
+```
+Landscape 16:9 frame. Side view tracking shot at hip height: the black-haired girl from
+the character sheet walks from left to right, framed only from her waist to her knees,
+her off-shoulder top hem, denim shorts and swinging hand with red nails filling the right
+half of the frame. A small crossbody bag strap across her hip is outlined with a thick
+neon green #39ff14 line, exactly like the red-outlined strap in the reference.
+Behind her: a long concrete wall covered in big bubbly graffiti tags (abstract shapes,
+no readable letters) in white, black and neon green, sprayed drips, halftone shading.
+Wide lens, slight motion blur streaks on the wall only. The wall is lit flat and pale;
+the girl's clothes are near-white with violet cel shadows.
+```
+
+### KF2. 로우앵글 발 (Seedance 첫 프레임)
+```
+Landscape 16:9 frame. Extremely low angle, camera almost on the ground: the girl's
+chunky lavender platform boots with buckles (from the character sheet) and, beside
+them, the rabbit's round cartoon feet, both mid-stride walking toward the right.
+Dark asphalt street, a single low hard light source from the back makes long sharp
+black shadows stretch toward the camera. A thin neon green #39ff14 stripe runs along
+the boot sole edge as the only accent, like the red tab on the reference sneakers.
+Background: a dark wall base and a pale strip of pavement at the top of frame.
+The boots fill the right half of the frame, rabbit feet slightly behind.
+```
+Seedance 프롬프트: `low angle tracking shot, the boots and the rabbit feet keep walking to the right in step, the camera tracks with them, long shadows move, no cuts`
+
+### KF3a. 정면 미디엄, 선글라스 (Seedance 첫 프레임)
+```
+Landscape 16:9 frame. Slightly low angle front shot, night city alley: the black-haired
+girl walks straight toward the camera, framed from the top of her head to her thighs,
+expressionless, wearing narrow black rectangular sunglasses. Next to her, the rabbit
+from the sheet walks beside her knee, wearing the same tiny black sunglasses, smiling
+its original smile. Keep the rabbit design 100% unchanged apart from the sunglasses.
+Behind them: dark tower blocks with a few lit square windows, a grey-violet sky,
+exactly the framing and mood of the hooded figure shot in the reference.
+A thin neon green #39ff14 rim light along the girl's hair and the rabbit's ears.
+```
+
+### KF3b. 같은 구도, 둘 다 고개를 오른쪽으로 (Seedance 끝 프레임)
+**첨부:** KF3a 결과물 + 원래 첨부
+```
+The SAME frame as the first attached image: same camera, same background, same
+characters, same sunglasses, same sizes. Only change: both the girl and the rabbit
+have stopped walking and turned their heads sharply to the right (screen right),
+as if they just noticed something in the corner. Their bodies still face the camera.
+```
+Seedance 프롬프트: `they walk toward the camera, then both stop and snap their heads to the right at the same moment, camera stays still`
+
+### KF4. 골목 구석의 제품 (정지 1장, 후반 푸시인)
+**첨부:** 제품 사진(원본) + 태블릿 시트 + KF1 결과물
+```
+Landscape 16:9 frame. Close-up of the product from the attached product photo,
+REDRAWN as a flat 2D anime object in the same style as the other frames: keep its
+exact shape, proportions, the round purple dial on the top corner and the screen layout,
+but render it with thin dark-violet outlines, flat cel shading and hard-edged highlights.
+It leans upright in the corner where a graffiti wall meets the dark asphalt, slightly
+tilted, as the hero object of the shot, filling the center third of the frame.
+A hard neon green #39ff14 rim light outlines its edges and a small neon green halftone
+glow sits behind it on the wall. Everything else is near-black and violet.
+Low angle, like the boombox close-up in the reference.
+```
+
+### KF5a. 얼굴 클로즈업, 선글라스 (Seedance 첫 프레임)
+```
+Landscape 16:9 frame. Extreme close-up, the girl crouched down so her face is level
+with the rabbit's face: the two faces side by side filling the frame, cheek to cheek,
+cropped at the forehead and the chin. Both wear the black sunglasses, girl
+expressionless, rabbit with its original smile. Background is a soft dark purple
+blur, like the extreme face close-up in the reference. Her red cheek star visible.
+Thin neon green #39ff14 reflections in both sunglasses lenses (the product's light).
+```
+
+### KF5b. 선글라스 벗고 찡긋 (Seedance 끝 프레임)
+**첨부:** KF5a 결과물 + 흑발 표정 시트 + 토끼 시트
+```
+The SAME frame as the first attached image: same camera, same crop, same background.
+Only change: both have pulled their sunglasses down and are holding them in their
+hands at the bottom of the frame. The girl winks with her left eye and gives a small
+confident smirk. The rabbit winks too with its original eye design and its original
+big smile. Keep both faces' designs exactly the same as the character sheets.
+```
+Seedance 프롬프트: `both pull their sunglasses down at the same time, then wink and smile at the camera, quick and snappy, camera still`
+
+### 후반 메모
+- ①→② 사이: 레퍼런스처럼 가로 스미어(휩) 4프레임
+- ③ 고개 돌림 박자(3.5박)에 ④ 하드컷, ④는 1→1.08 느린 푸시인 + 림라이트 깜빡 1회
+- ⑥: 네온그린/흰/검 사선 줄무늬 휩 2박 + 코믹 스타버스트 1프레임 + 가벼운 슬라이스 글리치 → MG2 첫 프레임
+- 크레딧: Seedance 3클립(KF2, KF3a→b, KF5a→b) ≈ 350
