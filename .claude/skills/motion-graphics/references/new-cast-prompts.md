@@ -478,3 +478,44 @@ readable text, wavy cloud hair, realistic face, chibi proportions.
 ```
 타탄 치마 유지 버전: OUTFIT의 jeans 줄을 아래로 교체.
 `- Short pleated mini skirt in crimson red and aubergine tartan, thin black belt.`
+
+### ⑦ Y2K 핫걸 턴어라운드
+STEP 1 결과 확정(데님 버전, 눈 OK). 첨부: 1 = character_07 전신, 2·3·4 = 원작 스타일
+```
+Character turnaround sheet of the character in the FIRST attached image.
+Landscape image (3:2). Plain flat background #cdc5db. No text, no labels, no grid lines.
+
+HOW TO USE THE ATTACHED IMAGES:
+- Image 1 = THE CHARACTER. Copy her design EXACTLY: face, eyes, freckles, lips,
+  proportions, hair, outfit, accessories, colors and line style.
+  Do not redesign, simplify or improve anything.
+- Images 2, 3, 4 = STYLE reference only (line, shading, palette, grain).
+  Do not copy those characters.
+
+LAYOUT: 4 full-body views side by side, same scale, same height, feet on one shared
+ground line, evenly spaced, nothing cropped:
+front view, three-quarter front view, side profile, back view.
+Relaxed neutral standing pose, arms down, one thumb hooked in the front pocket.
+In each view she looks straight ahead in the direction her head faces.
+
+DESIGN LOCK (must stay identical in every view):
+- Long egg-shaped face, flat warm light tan skin, small half-lidded almond eyes with
+  small dot irises exactly as in image 1, tiny freckle dots on the nose and cheeks,
+  small parted crimson red lips, small silver hoop earrings, thin silver chain necklace.
+- Very long straight honey-brown hair past the waist, center part, wispy bangs,
+  two chunky light blonde face-framing streaks in front.
+  Back view: the hair is one long straight flat sheet down to the waist, no streaks visible.
+- Fitted white ribbed tank top cropped above the navel, crimson red abstract script swash
+  on the chest front only. Back: plain white.
+- Low-rise very wide dusty-violet denim jeans with light contrast stitching, pockets,
+  thin black belt with a silver buckle, hems pooling over the shoes.
+- White sneakers with crimson red panels and laces.
+- About 7.5 heads tall, slim, long legs.
+
+STYLE: thin crisp uniform dark-violet line art, two-tone hard cel shading with flat shadow
+shapes, no gradients, violet monochrome palette with crimson red as the only accent,
+hair stays honey-brown with blonde streaks, fine film grain.
+
+DO NOT: change the face or eyes, big eyes, eye highlights, glossy skin, change proportions
+between views, thick outlines, gradients, 3D, readable text, extra accessories.
+```
