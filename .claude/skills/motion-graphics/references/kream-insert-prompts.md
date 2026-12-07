@@ -4,6 +4,47 @@
 흑발은 인서트 전용 의상 시트 `sheets/characters/char01_black-hair_B_turnaround.png` 사용.
 세부 내용과 컷 구성 표는 anime-style-bible.md 8번.
 
+## STEP P. 제품 시트 (KF4 전에 먼저)
+예전 `product_01_tablet-sheet.jpg` 는 손에 드는 납작한 판 모양이라 실제 제품과 다름 → 이 시트로 교체.
+실제 제품: 검은 쐐기형 스탠드에 꽂힌 듀얼 스크린 (위 작은 다크 화면 + 아래 큰 흰 화면), 오른쪽 위 보라 다이얼, 옆면 스피커 구멍 + 네온그린 LED 슬롯.
+첨부: ① 제품 사진 (네가 올린 것) ② 흑발 새 의상 시트 (그림체만)
+```
+Product design sheet, redrawn in a flat 2D animation style. Landscape image (3:2).
+Plain light lavender-grey background #cdc5db. No text, no labels.
+
+HOW TO USE THE ATTACHED IMAGES:
+- Image 1 (product photo) = THE EXACT PRODUCT. Reproduce its shape, proportions, parts
+  and their positions precisely. Only the rendering style changes, never the design.
+- Image 2 (character sheet) = RENDERING STYLE ONLY: copy its line weight, flat two-tone
+  cel shading and film grain. Do not draw the character.
+
+PRODUCT (match image 1 exactly):
+- A desktop device: a tall portrait screen unit docked in a black wedge-shaped stand,
+  leaning back at about 15 degrees, seen like a small easel.
+- Front face has TWO screens stacked: a short wide dark screen on top (about 1/4 of the
+  height) and a tall off-white screen below (about 3/4), separated by a thin dark line,
+  thin black bezel around both.
+- A round knurled rotary dial in vivid violet sits on the TOP-RIGHT corner, protruding
+  past the edge.
+- The stand: matte black, triangular wedge seen from the side, a small speaker grille
+  of dots near the top of its side, and a thin vertical slot near the bottom of its side
+  glowing neon green #39ff14.
+- Screens show only simple flat shapes (a blank card, a pill-shaped button), no text.
+
+VIEWS (same scale, aligned, evenly spaced, all on one shared ground line):
+front view, right side view (wedge profile), three-quarter view from the front right,
+back view, plus one close-up of the violet dial and one close-up of the glowing green slot.
+
+STYLE: flat 2D vector-like animation art, thin uniform dark-violet outlines, two-tone
+hard cel shading with flat hard-edged shadow shapes, a few sharp white highlight lines
+on the edges, no gradients, no reflections, no 3D rendering. Fine film grain.
+Palette: near-black, charcoal, lavender grey, off-white; violet only on the dial,
+neon green #39ff14 only on the side slot.
+DO NOT: change the proportions, move the dial, turn it into a phone or a laptop, add
+buttons, cameras, logos or readable text, glossy 3D render, gradients, perspective
+distortion in the front, side and back views.
+```
+
 ## KF1 허리 트래킹 (그림 1장)
 첨부: ① KF1_ref_hip-graffiti ② 흑발 의상 시트
 ```
@@ -89,7 +130,7 @@ DO NOT: change the background, the framing, the outfit or the rabbit's design; t
 Seedance: `they walk toward the camera, then both stop and snap their heads to the right at the same moment, camera stays still`
 
 ## KF4 골목 구석의 제품 (그림 1장)
-첨부: ① KF4_ref_boombox ② 제품 사진 ③ 태블릿 시트 ④ KF1 결과
+첨부: ① KF4_ref_boombox ② 제품 사진 ③ STEP P 제품 시트 ④ KF1 결과
 ```
 Landscape 16:9 frame from an edgy 2D animated music video, NOT an illustration.
 Image 1 = composition and style reference: copy its low angle, the way the object fills
