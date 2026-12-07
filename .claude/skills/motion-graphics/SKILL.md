@@ -52,7 +52,18 @@ kit/mg.js|.css   HTML/CSS scene kit (typography, layout, glass UI, blur-in, type
 kit/render.cjs   node render.cjs scene.html --out frames/ [--jobs 4] [--frames 0,40-48] [--mp4 o.mp4 --audio a.wav --light]
 kit/template.html  example HTML scene (secondary soft-UI look)
 kit/fonts/       Pretendard 500/600/700 (Korean + Latin)
+kit/esr_numpy.py Real-ESRGAN anime upscaler (realesr-animevideov3, x4) in pure numpy — no torch needed
+                   (download.pytorch.org is blocked here). ESR_PTH=path/to/.pth; run_tiled(uint8 HxWx3) → 4x float.
+                   ~13 s per 380x680 crop on CPU: upscale only the character box, not the whole frame.
 ```
+
+**Seedance 720p clips look soft and milky** once scaled to 1080p (lines blur, blacks lift, colours wash). Fix without new credits:
+ESRGAN the character box (`esr_numpy.py`), then quantile-map each channel back to the source still it was generated from
+(fit on frame 0 vs the uploaded first frame, character pixels only), see the project's `usage/comp2.py`.
+
+**On the light (white) look, Spider-Verse accents stay light:** `fringe d=8–14` on 1–2 frames at content hits, plus a
+colour-keeping halftone frame (same hue, darker dots — not `halftone`, which shifts hue, and not `ghost`/`blk`/full-colour
+hops, which read as flashes on white).
 
 Plan file for `verse.py apply` (frames are 1-based PNG numbers, applied top to bottom, in place):
 
