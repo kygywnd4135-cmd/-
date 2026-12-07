@@ -138,12 +138,14 @@ the frame, the bold white outlines on near-black and the mood, but not the boomb
 Image 2 = THE PRODUCT (shape and details). Image 3 = the product drawn in our style.
 Image 4 = same-series frame: match its rendering.
 
-Close-up of the product from image 2, REDRAWN as a flat 2D anime object: keep its exact
-shape, proportions, the round purple dial on the top corner and the screen layout, with
-thin dark-violet outlines, flat cel shading and hard-edged highlights. It leans upright
-in the corner where a graffiti wall meets the dark asphalt, slightly tilted, as the hero
-of the shot, filling the center third of the frame. A hard neon green #39ff14 rim light
-outlines its edges and a small neon green halftone glow sits behind it on the wall.
+Close-up of the product from image 2, REDRAWN as a flat 2D anime object in the style of
+image 3: keep its exact shape: the two stacked screens docked in the black wedge stand,
+the violet dial on the top-right corner, the neon green slot on the side of the stand;
+thin dark-violet outlines, flat cel shading and hard-edged highlights. It stands on the
+dark asphalt in the corner where a graffiti wall meets the ground, seen from a low
+front-right angle, as the hero of the shot, filling the center third of the frame.
+The screens glow softly off-white. A hard neon green #39ff14 rim light outlines its
+edges and a small neon green halftone glow sits behind it on the wall.
 Everything else is near-black and violet.
 
 STYLE: thin dark-violet line art, flat hard-edged shapes, two-tone cel shading, halftone
