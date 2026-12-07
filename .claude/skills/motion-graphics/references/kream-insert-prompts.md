@@ -156,37 +156,36 @@ DO NOT: text, logos, boombox, cassette, readable screen text, smooth gradients, 
 3D render, realistic, characters.
 ```
 
-## KF5a 얼굴 클로즈업, 선글라스 (Seedance 첫 프레임)
-첨부: ① KF5_ref_face-closeup ② 흑발 의상 시트 ③ 흑발 표정 시트 ④ 토끼 시트 ⑤ KF1 결과
+## KF5a 얼굴 클로즈업, 선글라스 (Seedance 첫 프레임) — 흑발 혼자 (토끼 얼굴 뺌)
+첨부: ① KF5_ref_face-closeup ② 흑발 새 의상 시트 ③ 흑발 표정 시트 ④ KF1 결과
 ```
 Landscape 16:9 frame from an edgy 2D animated music video, NOT an illustration.
 Image 1 = composition and style reference: copy its extreme close-up crop, the dark
 purple tones and mood. Ignore the bubblegum sphere. Images 2 and 3 = the girl's face.
-Image 4 = the rabbit. Image 5 = same-series frame: match its rendering.
+Image 4 = same-series frame: match its rendering.
 
-Extreme close-up: the girl crouched down so her face is level with the rabbit's face,
-the two faces side by side filling the frame, cheek to cheek, cropped at the forehead
-and the chin, the navy-trimmed collar of her grey tee just visible. Both wear black
-sunglasses; the girl expressionless, the rabbit with its original smile. Background is
-a soft dark purple blur. Her red cheek star visible. Thin neon green #39ff14 reflections
-in both sunglasses lenses.
+Extreme close-up of the black-haired girl alone, her face filling the frame, cropped at
+the forehead and the chin, her blunt bangs and long straight hair framing the face, the
+navy-trimmed collar of her grey tee just visible at the bottom. She wears narrow black
+rectangular sunglasses, expressionless, mouth closed. Background is a soft dark purple
+blur. Her red cheek star visible. Thin neon green #39ff14 reflections in the sunglasses
+lenses.
 
 STYLE: thin dark-violet line art, flat hard-edged shapes, two-tone cel shading, halftone
 dots instead of gradients, film grain, slight color misregistration, vignette.
 Palette: near-black aubergine, desaturated purple-grey, lavender grey, white. The ONLY
 saturated accent is neon green #39ff14. No red except her star hair pin and cheek star.
-DO NOT: text, logos, bubblegum, cute storybook look, soft pastel, smooth gradients,
-bokeh, 3D, realistic, changing the faces.
+DO NOT: text, logos, bubblegum, rabbit, other characters, cute storybook look, soft
+pastel, smooth gradients, bokeh, 3D, realistic, changing her face.
 ```
 
 ## KF5b 선글라스 벗고 찡긋 (Seedance 끝 프레임)
-첨부: ① KF5a 결과 ② 흑발 표정 시트 ③ 토끼 시트
+첨부: ① KF5a 결과 ② 흑발 표정 시트
 ```
 The SAME frame as image 1: same camera, same crop, same background, same style and
-colors. Only change: both have pulled their sunglasses down and hold them in their hands
-at the bottom of the frame. The girl winks with her left eye and gives a small confident
-smirk. The rabbit winks too, with its original eye design and its original big smile.
-Keep both faces exactly as in images 2 and 3.
-DO NOT: change the framing, the background or the face designs; text.
+colors. Only change: she has pulled her sunglasses down with one hand (hand and glasses
+at the bottom edge of the frame), and she winks with her left eye with a small confident
+smirk. Keep her face design exactly as in image 2.
+DO NOT: change the framing, the background or her face design; rabbit; text.
 ```
-Seedance: `both pull their sunglasses down at the same time, then wink and smile at the camera, quick and snappy, camera still`
+Seedance: `she pulls her sunglasses down, then winks and smirks at the camera, quick and snappy, camera still`
