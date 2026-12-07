@@ -352,3 +352,18 @@ halftone, light band, detailed realistic hands, changing the pose, crop or stick
 처음부터 다시 뽑을 때는 TH2-B·C 의 SHARED SETUP 에서 빛 줄을 바꾼다:
 `- Key light: window light from the LEFT, drawn ONLY as flat hard-edged two-tone shapes: a pale cool lavender-white (#f4eefa) lit area and dusky violet shadow. No warm colors, no glow, no soft falloff.`
 그리고 STYLE 줄에서 `halftone dots instead of gradients, film grain` 을 빼고 `flat cel animation colors exactly like the attached animation frames` 로 바꾼다.
+
+## TH3 — 선글라스 윙크 클로즈업을 줌아웃 (정수리~쇄골)
+
+원본: 영상 속 선글라스 내리는 윙크 클로즈업 프레임. 새로 그리지 말고 **캔버스 확장(아웃페인트)** 으로 쓴다.
+16:9 캔버스에 원본을 약 45% 크기로 줄여 가로 가운데, 위에서 약 20% 지점에 놓고 주변만 채운다 (얼굴 픽셀 보존). 끝나면 업스케일.
+
+```
+Outpaint / zoom out this exact frame. Keep the existing face, eyes, wink, smile, blush, red cheek star, hair clips, hand and sunglasses pixel-identical — only paint the new area around it.
+New framing: pull the camera back so the shot shows her from the very top of her head down to her collarbones, centered, 16:9, a little empty dark space above her head.
+Fill in: the top of her head with the same glossy black hair and center-parted crown, the blunt bangs continuing upward; her long straight black hair falling past both sides of her face over her shoulders; her neck, bare shoulders and collarbones; an off-shoulder lilac top with white ribbon bows at the shoulders, cropped at the bottom of the frame.
+Hands: her right hand (image left) keeps holding the black sunglasses with the neon green lens glint, pulling them down below her eyes, red nails. No other hands.
+Lighting: continue the same hard-edged diagonal light band that crosses her face — it runs from upper right to lower left across her hair, neck and shoulder as flat two-tone shapes; everything outside it in dusky violet shadow.
+Background: the same dark purple, plain, with a soft darker vignette at the edges.
+Style: identical to the original frame — flat cel animation, clean thin dark line art, the same fine halftone dot texture on skin, muted lavender skin, deep purple-black hair. Not realistic, no 3D, no glow, no extra props, no text.
+```
