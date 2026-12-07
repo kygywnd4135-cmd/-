@@ -189,3 +189,43 @@ smirk. Keep her face design exactly as in image 2.
 DO NOT: change the framing, the background or her face design; rabbit; text.
 ```
 Seedance: `she pulls her sunglasses down, then winks and smirks at the camera, quick and snappy, camera still`
+
+## TH 유튜브 썸네일 일러스트 (글자는 따로 얹음)
+레퍼런스는 사용자가 보낸 KREAM 썸네일 구도. 제목·로고·재생시간 자리는 흐려서 첨부한다(글자가 남아 있으면 모델이 따라 그림). 파일: scratchpad `thumbgen/ref_thumb_composition.png`, 펜은 `thumbgen/ref_pen_product.png` (영상 1064f 손글씨 컷).
+첨부: ① ref_thumb_composition ② 흑발 의상 시트 (char01_black-hair_B_turnaround) ③ 흑발 표정 시트 ④ ref_pen_product (주황 펜) ⑤ STEP P 제품 시트 결과
+```
+Landscape 16:9 thumbnail illustration in the style of an edgy 2D animated music video,
+NOT a photo. Image 1 = composition and mood reference: copy its layout (character on the
+left third, the hero object on a pedestal at the bottom right, a big calm empty area in
+the middle for a title), the round white light in the top-right corner, the dim bedroom
+wall behind, and its "monochrome plus one accent" coloring, but not its character, the
+sneaker or the phone. The blurred patches in image 1 are where text was: ignore them.
+Image 2 = the girl's design and outfit. Image 3 = her face. Image 4 = the orange stylus
+(exact shape and color). Image 5 = the product drawn in our style.
+
+The black-haired girl from image 2, framed from the top of her head to her waist, sits on
+the left third of the frame in three-quarter view, body turned toward screen right, eyes
+glancing at the camera with a cool, half-lidded, slightly bored look. Keep her face exactly
+as in image 3: blunt bangs, long straight black hair, red star hair pin, red cheek star.
+She wears big over-ear headphones in crimson red over her hair. She is blowing a round
+pale lavender-pink bubble-gum bubble, about the size of her fist, from her lips.
+Her right hand is raised at chest height, spinning the slim orange stylus from image 4
+around her thumb in a pen-spinning trick: one single pen, caught mid-spin, tilted
+diagonally, with 2-3 thin curved white motion arcs around it; red nails; five fingers.
+
+Bottom right: the product from image 5 (two stacked screens docked in the black wedge
+stand, violet dial on the top-right corner, neon green #39ff14 slot on the side) stands on
+a plain crimson-red box pedestal, seen from a slightly low angle, cropped by the bottom
+edge like the sneaker in image 1. Its screens glow off-white with no text.
+Background: a dim dusky-violet bedroom wall with a pinned paper poster, the soft round
+white light in the top-right corner. Keep the middle of the frame simple and uncluttered.
+
+STYLE: thin dark-violet line art, flat hard-edged shapes, two-tone cel shading, halftone
+dots instead of gradients, light film grain.
+Palette: violet-magenta monochrome (aubergine, dusky violet, lavender grey, off-white).
+Accents only: crimson red (headphones, pedestal, hair pin, cheek star, nails), orange only
+on the stylus, neon green only on the product's slot.
+DO NOT: any text, letters or logos, sneakers, phone, other characters, rabbit, glossy 3D,
+realistic rendering, smooth gradients, extra fingers, two pens, changing her face.
+```
+펜 돌리는 손이 뭉개지면 손 문장만 바꿔서 다시 돌린다: `Her right hand is raised at chest height, the slim orange stylus from image 4 balanced across the backs of her fingers, mid-roll, with 2 thin curved white motion arcs.`
