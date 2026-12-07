@@ -415,3 +415,66 @@ skin stays natural dark brown, fine film grain.
 DO NOT: change the face, change the skirt colors, gold jewelry, change proportions between
 views, thick outlines, gradients, 3D, text, extra accessories.
 ```
+
+---
+
+## ⑦ Y2K 핫걸 — STEP 1 전신
+첨부: 1·2·3 = 원작 스타일, 4 = character_05 (같은 세계관), 5 = 사진.
+겹침 정리: ⑥이 이미 빨간 타탄 치마 → ⑦은 로우라이즈 데님으로 변경(기본값). 금발은 ③의 구름머리와 겹치지 않게 생머리 + 앞머리 하이라이트 투톤. 학교 광고라 노출 강조 없이.
+```
+FULL-BODY character design of a NEW original female character, head to toe.
+Vertical portrait image (2:3).
+
+HOW TO USE THE ATTACHED IMAGES:
+- Images 1, 2, 3 = STYLE reference ONLY (drawing style, face construction, line, shading,
+  palette, texture). Do NOT copy those characters.
+- Image 4 = SAME-UNIVERSE reference: match its rendering, line weight, proportions and
+  palette exactly. Do NOT copy its face, hair color, sunglasses or outfit.
+- Image 5 (photo) = CONCEPT reference ONLY: take the Y2K hairstyle, the tank top, the
+  attitude and the high camera angle mood. Do NOT copy the photo's realism and do NOT make
+  the face resemble the real person.
+
+FRAMING: long shot, entire body from the top of the hair to the soles of the shoes,
+both feet on the ground, empty margin above and below, character about 85% of image height.
+
+POSE: standing with hip popped to one side, one hand lifted pushing her hair back,
+the other hand hooked on her belt. Chin slightly down, looking straight into the camera
+with a confident, unimpressed look.
+
+BODY: adult woman, about 7 to 7.5 heads tall, slim, long legs.
+
+SKIN: flat warm light tan skin, no shading gradient, one hard-edged shadow shape.
+A few tiny freckle dots across the nose and cheeks.
+
+FACE:
+- Long vertically elongated egg-shaped face, narrow softly rounded chin, width:height 1 : 1.4.
+- Small wide-set upward-slanted almond eyes, half-lidded, eyelid = one thin dark-violet line,
+  iris = small solid black dot touching the upper lid, NO catchlight,
+  2-3 short eyelash ticks at the outer corners.
+- Almost no nose. Small low mouth, lips slightly parted, filled with flat crimson red.
+
+HAIR: long straight hair past the shoulders, center part, thin wispy curtain bangs.
+Two flat tones only: muted honey-beige base with darker roots drawn as a separate flat
+shape, and two chunky light blonde face-framing streaks in front (Y2K highlights).
+Drawn as big flat shapes with a few thin strand lines, no shine. NOT wavy, NOT a cloud shape.
+
+OUTFIT:
+- Fitted white ribbed tank top, modest scoop neckline, cropped just above the navel,
+  with a crimson red varsity-style script logo across the chest drawn as an abstract
+  swash with a tail underline (illegible, NOT real letters).
+- Low-rise baggy dusty-violet denim jeans with a few seam lines, wide legs pooling at
+  the ankles, thin black belt with a silver buckle.
+- Small silver hoop earrings, thin silver chain necklace.
+- Chunky white sneakers with crimson red details.
+
+LINE & COLOR: thin uniform dark-violet line art, some lines open-ended, two-tone hard cel
+shading on clothes and hair only, flat shapes, no gradients. Strict palette: near-black
+aubergine, dusty violet, lavender grey, white, crimson red as the ONLY saturated color,
+plus muted honey-beige hair and tan skin. Fine film grain. Plain flat background #cdc5db.
+
+DO NOT: big anime eyes, doll eyes, eye highlights, glossy skin, blush, cleavage,
+sexualized pose, soft gradient shading, painterly rendering, 3D, thick outlines,
+readable text, wavy cloud hair, realistic face, chibi proportions.
+```
+타탄 치마 유지 버전: OUTFIT의 jeans 줄을 아래로 교체.
+`- Short pleated mini skirt in crimson red and aubergine tartan, thin black belt.`
