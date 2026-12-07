@@ -557,7 +557,7 @@ bigger tablet, change the character, big eyes, gradients, 3D, readable text, ext
 
 [CHARACTER NOTE]
 - 2 빨간 캡: `Red paisley cap worn forward, short braids tied back, black bomber jacket open, wallet chain visible at the hip. Natural dark brown skin stays exactly as in image 1.`
-- 3 금발: `Huge round cloud of wavy champagne blonde hair around the head and shoulders, round mochi face, oversized sweatshirt sleeves covering half of the hands. Keep her round face — do not make it long.`
+- 3 금발: (수정 2026-12-07) 턴어라운드(둥근 모찌 얼굴) 대신 인트로 실제 프레임(scratchpad/usage/ref_char3_blonde_face.png)을 1번으로 첨부. 길쭉한 얼굴 + 아래로 흘러내리는 긴 웨이브. 아래 '3 금발 전용 프롬프트' 참고.
 - 4 후드 비니남: `Hood pulled up over the light grey beanie, messy bangs over the eyes, hoodie front covered in red scribble writing. The tablet and pen are held with his sleeves pushed up slightly.`
 - 5 셀카 흑발녀: `Red-lens oval sunglasses low on the tip of the nose, eyes looking down at the screen over the frames. Plaid scarf, glossy cropped puffer, chain bag strap across the body.`
 - 6 Y2K: `Long straight honey-brown hair with two blonde front streaks, freckles, small crimson lips, white ribbed crop tank with the red script swash, low-rise violet jeans with a black belt.`
@@ -570,4 +570,46 @@ hand, tilted, slightly motion-blurred with two short speed lines. Her right hand
 reaching up toward the pen. Her left hand still holds the small tablet at chest height.
 Her eyes look up at the falling pen, eyebrows slightly raised.
 DO NOT: change anything else, add text, add a background.
+```
+
+### 3 금발 전용 프롬프트 (턴어라운드 대신 인트로 프레임 기준)
+첨부: 1 = 인트로 금발 프레임, 2 = 흑발 기준 프레임, 3 = 태블릿 시트, 4 = 펜 시트
+"round mochi face" 지시가 GPT 결과를 망침 → 인트로에 실제로 쓰인 비율(다른 캐릭터와 같은 갸름한 얼굴, 어깨 아래로 흘러내리는 웨이브)로 고정.
+```
+A single still frame from a 2D animated commercial. Landscape image (3:2).
+Pure flat white background (#ffffff), completely empty: no floor, no shadow, no props,
+no text, no grain on the background.
+
+HOW TO USE THE ATTACHED IMAGES:
+- Image 1 = THE CHARACTER. This is a frame from the actual film — copy her EXACTLY:
+  face shape, face proportions, eyes, hair, body proportions, outfit, colors, line style.
+  Ignore its green background, its camera angle, her pose and the sticker in her hand.
+- Image 2 = LAYOUT MASTER. This frame will be hard-cut against image 2, so match it EXACTLY:
+  same camera, same framing (top of the head to mid-thigh), same character scale and
+  head height, same pose, same arm and hand positions, same tablet size, position and
+  angle, same pen size and angle. ONLY the character changes. Do NOT copy image 2's
+  character, hair, face or outfit.
+- Images 3, 4 = the tablet and pen designs. The tablet and pen must look exactly as in image 2.
+
+CHARACTER (as in image 1):
+- Slim oval face with a softly pointed chin, the same face construction as image 2's
+  character — NOT a round face, NOT chubby cheeks.
+- Small half-lidded almond eyes with small dot irises, no catchlights, tiny calm smile.
+- Long wavy champagne blonde hair with a center part and loose strands over the forehead,
+  flowing DOWN past the shoulders to the waist in big soft waves. NOT a round cloud,
+  NOT big volume around the head.
+- Oversized dark violet ribbed turtleneck sweater with three crimson red bitten
+  apple-core prints in a vertical row on the front, long sleeves with ribbed cuffs.
+- Thin black crossbody strap with a small round black bag at the hip.
+- Short black pleated skirt peeking under the sweater hem.
+
+POSE: holding the small tablet at chest height in the left hand, writing on its screen with
+the orange pen in the right hand, eyes looking down at the screen, calm focus.
+
+STYLE: same as image 1 — thin uniform dark-violet line art, two-tone hard cel shading,
+flat shapes, no gradients, fine film grain on the character only.
+
+DO NOT: round face, chubby cheeks, chibi proportions, cloud-shaped hair, background color,
+floor, cast shadow, different framing or scale from image 2, bigger tablet, big eyes,
+gradients, 3D, readable text, the sticker, extra props.
 ```
