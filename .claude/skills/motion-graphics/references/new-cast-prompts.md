@@ -519,3 +519,55 @@ hair stays honey-brown with blonde streaks, fine film grain.
 DO NOT: change the face or eyes, big eyes, eye highlights, glossy skin, change proportions
 between views, thick outlines, gradients, 3D, readable text, extra accessories.
 ```
+
+---
+
+## 사용 씬 (2026-12-07): 6명 착착 전환
+6명 = 1 흑발, 2 빨간 캡, 3 금발, 4 후드 비니남, 5 셀카 흑발녀, 6 Y2K (브레이드 제외).
+흰 배경, 정면, 머리~허벅지 중간. 기준 프레임 = 흑발 (scratchpad/usage/u1_blackhair_FINAL.png, 태블릿 절반으로 줄인 버전).
+
+### 2~6 공통 프롬프트
+첨부: 1 = 그 캐릭터 턴어라운드, 2 = 흑발 기준 프레임, 3 = 태블릿 시트, 4 = 펜 시트
+```
+A single still frame from a 2D animated commercial. Landscape image (3:2).
+Pure flat white background (#ffffff), completely empty: no floor, no shadow, no props,
+no text, no grain on the background.
+
+HOW TO USE THE ATTACHED IMAGES:
+- Image 1 = THE CHARACTER (turnaround sheet). Copy face, hair, outfit, colors and line
+  style EXACTLY.
+- Image 2 = LAYOUT MASTER. This frame will be hard-cut against image 2, so match it EXACTLY:
+  same camera, same framing (top of the head to mid-thigh), same character scale and
+  head height, same pose, same arm and hand positions, same tablet size, position and
+  angle, same pen size and angle. ONLY the character changes. Do NOT copy image 2's
+  character, hair, face or outfit.
+- Images 3, 4 = the tablet and pen designs. The tablet and pen must look exactly as in image 2.
+
+POSE: holding the small tablet at chest height in the left hand, writing on its screen with
+the orange pen in the right hand, eyes looking down at the screen, deadpan focus.
+[CHARACTER NOTE]
+
+STYLE: same as image 1 — thin uniform dark-violet line art, two-tone hard cel shading,
+flat shapes, no gradients, violet monochrome + crimson red accent,
+fine film grain on the character only.
+
+DO NOT: background color, floor, cast shadow, different framing or scale from image 2,
+bigger tablet, change the character, big eyes, gradients, 3D, readable text, extra props.
+```
+
+[CHARACTER NOTE]
+- 2 빨간 캡: `Red paisley cap worn forward, short braids tied back, black bomber jacket open, wallet chain visible at the hip. Natural dark brown skin stays exactly as in image 1.`
+- 3 금발: `Huge round cloud of wavy champagne blonde hair around the head and shoulders, round mochi face, oversized sweatshirt sleeves covering half of the hands. Keep her round face — do not make it long.`
+- 4 후드 비니남: `Hood pulled up over the light grey beanie, messy bangs over the eyes, hoodie front covered in red scribble writing. The tablet and pen are held with his sleeves pushed up slightly.`
+- 5 셀카 흑발녀: `Red-lens oval sunglasses low on the tip of the nose, eyes looking down at the screen over the frames. Plaid scarf, glossy cropped puffer, chain bag strap across the body.`
+- 6 Y2K: `Long straight honey-brown hair with two blonde front streaks, freckles, small crimson lips, white ribbed crop tank with the red script swash, low-rise violet jeans with a black belt.`
+
+### 펜 떨어지는 첫 프레임 (흑발 기준 프레임에서 수정)
+```
+Edit this image. Keep the character, framing, camera, background and style EXACTLY the same.
+Change only this moment: the orange pen is falling through the air just above her right
+hand, tilted, slightly motion-blurred with two short speed lines. Her right hand is open,
+reaching up toward the pen. Her left hand still holds the small tablet at chest height.
+Her eyes look up at the falling pen, eyebrows slightly raised.
+DO NOT: change anything else, add text, add a background.
+```
